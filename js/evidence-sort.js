@@ -507,7 +507,7 @@ var evidenceSortData = {
                 source: 'https://constitutioncenter.org/the-constitution/supreme-court-case-library/kennedy-v-bremerton-school-district'
             },
             {
-                text: 'Kennedy was an employee (coach) of a public school acting in an official capacity.',
+                text: 'Kennedy was a public school coach, on the field right after the game. The two sides disagree about whether he was still on duty.',
                 petitionerFeedback: 'Public employees don\'t surrender their personal free speech and religious rights during every work moment.',
                 respondentFeedback: 'Government employees have different obligations than private citizens when acting in their official role.',
                 canBeBoth: true,
@@ -576,9 +576,9 @@ var evidenceSortData = {
                 source: 'https://www.uscourts.gov/about-federal-courts/educational-resources/educational-activities/fourth-amendment-activities/new-jersey-v-tlo/facts-and-case-summary-new-jersey-v-tlo'
             },
             {
-                text: 'The initial search found cigarettes in the purse, proving T.L.O. had lied about not smoking.',
-                respondentFeedback: 'Finding cigarettes validated the search only to that point. The administrator should have stopped there.',
-                petitionerFeedback: 'The discovery proved T.L.O. lied, which gave reason to believe she might be hiding more.',
+                text: 'The first look in the purse found cigarettes. T.L.O. had said she did not smoke at all.',
+                respondentFeedback: 'Having cigarettes was not against school rules, and it does not show she smoked in the restroom. Even if the first look was fair, the administrator should have stopped there.',
+                petitionerFeedback: 'Cigarettes in the purse undercut her denial, which gave reason to believe she might be hiding more.',
                 canBeBoth: false,
                 source: 'https://www.uscourts.gov/data-news/judiciary-news/2015/05/14/judge-recalls-1985-case-still-shapes-students-rights'
             },
