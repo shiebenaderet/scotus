@@ -97,9 +97,9 @@ var CASE_PREP_DATA = {
             { q: 'One-sentence rule, counsel.', tip: 'Personal liberty with a medical exception vs. reasonable public health measures in an epidemic.' }
         ],
         pair: {
-            other: 'Payton v. New York',
-            href: 'payton.html',
-            prompt: 'Payton is about when the government may enter your home. Jacobson is about what the government may require of your body. Which deserves more protection, and when may the community’s safety override either?'
+            other: 'Riley v. California',
+            href: 'riley.html',
+            prompt: 'Jacobson is about what the government may require of your body during an outbreak. Riley is about what police may read on your phone after an arrest. In which case was the danger to the community more urgent, and how should that change the rule?'
         },
         sources: [
             {
@@ -400,9 +400,9 @@ var CASE_PREP_DATA = {
             { q: 'Counsel, state your test in one sentence.', tip: 'Reasonable suspicion vs. probable cause vs. warrant. Pick one and defend it.' }
         ],
         pair: {
-            other: 'Payton v. New York',
-            href: 'payton.html',
-            prompt: 'T.L.O. is a school purse. Payton is a home. Why might the Fourth Amendment treat those places differently?'
+            other: 'Riley v. California',
+            href: 'riley.html',
+            prompt: 'T.L.O. is a purse searched at school. Riley is a phone searched by police. Why might the Fourth Amendment ask for more before one search than the other?'
         },
         sources: [
             {
@@ -755,6 +755,156 @@ var CASE_PREP_DATA = {
                 title: '“A man’s house is his castle”',
                 excerpt: 'English and American law long treated the home as the place most protected from the king’s officers. Payton uses that tradition; New York says modern policing of felonies changed the balance.',
                 citation: 'Common-law maxim; see discussion in Fourth Amendment home-entry cases preceding Payton.'
+            }
+        ]
+    },
+
+    riley: {
+        shortTitle: 'Riley v. California',
+        petitioner: { name: 'David Riley', legal: 'Petitioner' },
+        respondent: { name: 'California (the State)', legal: 'Respondent' },
+        amendment: 'Fourth Amendment — a phone taken in an arrest',
+        question: 'When police arrest someone, may they search the information on that person’s cell phone without a warrant?',
+        drivingFrame: 'This case asks when solving crimes and protecting officers may override the privacy of everything a person keeps on a phone.',
+        drivingFrameSimple: 'Police arrested Riley and took his phone. They looked through it with no warrant. The fight: is that an unreasonable search, or is an arrest enough?',
+        drivingFrameQuick: 'Police arrested a man and took his phone. They looked through it with no warrant. Was that fair, or was the arrest enough?',
+        law: {
+            issue: 'May police search the digital information on a cell phone taken from a person they have arrested, without a warrant?',
+            issueSimple: 'May police look through an arrested person’s phone if they have no warrant?',
+            issueQuick: 'Can police look through a phone after an arrest with no warrant?',
+            clause: 'The right of the people to be secure in their persons, houses, papers, and effects, against unreasonable searches and seizures, shall not be violated, and no Warrants shall issue, but upon probable cause…',
+            clauseCite: 'Fourth Amendment',
+            plain: 'The Fourth Amendment protects a person’s papers and effects, and police usually need a warrant to search them. There is an old exception: officers may search a person they have just arrested, and the things that person is carrying, to find weapons and to keep evidence from being destroyed. Police took Riley’s phone from his pocket during a lawful arrest and looked through it twice with no warrant. One side says a phone is nothing like a wallet or a cigarette pack: it holds a person’s whole private life, and once police have it in hand, they can wait for a judge. The other side says the rule has always covered whatever an arrested person carries, and phone evidence can be erased or locked while officers wait.',
+            steps: [
+                { label: 'The rule:', text: 'The Fourth Amendment protects papers and effects. Police usually need a warrant to search them. One exception: police may search a person they arrest and what that person is carrying.' },
+                { label: 'What it means here:', text: 'Police lawfully arrested Riley and took the phone from his pocket. They looked through it at the scene and again two hours later. They had no warrant.' },
+                { label: 'Riley says:', text: 'Police may take the phone, but they need a judge’s warrant to read what is on it.' },
+                { label: 'California says:', text: 'A phone found on an arrested person may be searched like anything else that person is carrying. Waiting risks losing the evidence.' },
+                { label: 'Your job:', text: 'Argue whether searching the phone with no warrant was “unreasonable.”' }
+            ],
+            stepsQuick: [
+                { label: 'The rule:', text: 'The Fourth Amendment protects a person’s things. A warrant is permission from a judge. But police may search a person they arrest.' },
+                { label: 'Here:', text: 'Police arrested Riley and took his phone. They looked through it two times. They had no warrant.' },
+                { label: 'Riley says:', text: 'Police may take the phone. They need a warrant to look through it.' },
+                { label: 'California says:', text: 'Police may search what an arrested person is carrying. A phone is one of those things.' },
+                { label: 'Your job:', text: 'Pick one of these rules and argue for it.' }
+            ],
+            terms: [
+                { term: 'warrant', meaning: 'A judge’s written permission to search. Riley says police needed one before reading his phone; California says an arrest makes one unnecessary.', simple: 'A judge’s written OK to search. Riley says police needed one to read his phone.', quick: 'Permission from a judge.' },
+                { term: 'search incident to arrest', meaning: 'A search police may make, without a warrant, of a person they have just arrested and the things that person is carrying. Courts allow it for two reasons: to find weapons and to keep evidence from being destroyed. Both sides accept the rule; they fight over whether it reaches the data inside a phone.', simple: 'A search of a person who was just arrested, and of what that person is carrying. No warrant is needed. The two sides fight over whether this rule covers what is inside a phone.', quick: 'A search of a person who was just arrested. Police do not need a warrant for it.' },
+                { term: 'digital data vs. a physical object', meaning: 'The phone itself is an object: police can hold it and check it for a hidden weapon. The messages, photos, and records stored on it are data. Riley says the old rule covers the object, not the data.', simple: 'The phone is an object police can hold. The messages and photos on it are data. Riley says police may take the object but need a warrant for the data.', quick: 'The phone is a thing. The photos and messages on it are data.' }
+            ]
+        },
+        tests: {
+            petitioner: {
+                title: 'Take the phone, then get a warrant',
+                text: 'Police may take a phone from an arrested person and check it for a hidden weapon. To search the information on it, they need a warrant from a judge, unless there is a real emergency (exigent circumstances).',
+                textSimple: 'Riley’s rule: police may take the phone and keep it. To look through what is on it, they need a warrant — unless it is an emergency.',
+                textQuick: 'Riley wants this rule. Police may take the phone. To look through it, they need a warrant. An emergency is different.'
+            },
+            respondent: {
+                title: 'What an arrested person carries may be searched',
+                text: 'If police lawfully arrest a person, they may search what that person is carrying, including a cell phone, without a warrant. Making officers wait lets evidence be erased or locked, and officers need one clear rule to follow.',
+                textSimple: 'California’s rule: if police lawfully arrest a person, they may search what that person is carrying, and that includes a phone.',
+                textQuick: 'California wants this rule. If police arrest a person, they may search what the person is carrying. A phone is one of those things.'
+            }
+        },
+        theorySamples: {
+            petitioner: [
+                'David Riley, a San Diego college student whose smartphone was searched after his arrest, and in the companion case Brima Wurie of Boston.',
+                'Police stopped Riley for expired tags, found two guns, arrested him, and took the phone from his pocket. An officer scrolled through it at the scene, and a detective went through its photos and videos two hours later. No one asked a judge.',
+                'Does the Fourth Amendment require a warrant before police search the information on a phone taken during an arrest?',
+                'The Amendment protects “papers, and effects.” A phone holds more of both than any pocket ever could.',
+                'The Court should hold that police may take a phone during an arrest but need a warrant to search what is on it, unless there is an emergency.',
+                'An arrest-is-enough rule would let police read years of anyone’s messages and photos after an arrest for something as small as expired tags.'
+            ],
+            respondent: [
+                'The State of California, defending a search its own courts found lawful.',
+                'Police lawfully arrested Riley after finding two loaded guns in his car. The phone was in his pocket. What officers saw on it helped connect him to a shooting.',
+                'If police may search a wallet, an address book, or a cigarette pack found on an arrested person, why should a phone in the same pocket be off limits?',
+                'The Fourth Amendment bans unreasonable searches. Searching an arrested person has been treated as reasonable for a very long time.',
+                'The Court should hold that the same rule that covers everything else an arrested person carries also covers a cell phone.',
+                'A warrant requirement would give suspects’ friends time to erase a phone from far away, in the very cases where the phone is the best evidence.'
+            ]
+        },
+        weighing: {
+            petitioner: [
+                'The reasons for searching an arrested person are weapons and destroyed evidence; data on a phone is neither once police hold the phone.',
+                'A phone holds far more than a wallet: years of messages, thousands of photos, and a record of where a person has been.',
+                'The detective searched two hours later at the station. There was time to ask a judge.',
+                'People are arrested for small offenses too. Any arrest would open the whole phone.'
+            ],
+            respondent: [
+                'United States v. Robinson let police search what an arrested person carries, with no extra reason needed.',
+                'A phone can be erased from far away or lock itself; evidence can be lost while officers wait.',
+                'Officers making an arrest need one clear rule, not a different answer for each kind of data.',
+                'The search helped connect a suspect to a shooting. Solving violent crime protects the community.'
+            ]
+        },
+        hardSide: null,
+        hotBench: [
+            { q: 'Police may open a cigarette pack in your pocket. Why not a phone?', tip: 'This is the whole fight. Say what makes a phone different, or say why the difference should not matter.' },
+            { q: 'Could a friend erase the phone while police wait for a judge?', tip: 'California: yes, that is the danger. Riley: turn it off, pull the battery, or block the signal, then get the warrant.' },
+            { q: 'The detective looked two hours later at the station. Does the timing matter?', tip: 'Riley: there was no rush by then. California: the phone was already lawfully taken in the arrest.' },
+            { q: 'Would your rule be the same for an arrest for expired tags and an arrest for a shooting?', tip: 'The Fourth Amendment does not list crimes. But how serious the crime is can matter to what is reasonable.' },
+            { q: 'What if the phone might show where a kidnapped child is?', tip: 'That is an emergency (exigent circumstances). Both sides can accept emergencies without giving up the rest of the case.' },
+            { q: 'Before phones, police could read an address book or a letter in your pocket. What changed?', tip: 'Riley: the amount, and the kinds of information. California: the kind of thing is the same, only the form is new.' },
+            { q: 'Can police at least look at the last few calls?', tip: 'A middle rule sounds fair. Explain where the line would be and how an officer on the street would know it.' },
+            { q: 'Counsel, one-sentence rule.', tip: 'Warrant to search a phone unless there is an emergency vs. an arrest lets police search what the person carries.' }
+        ],
+        pair: {
+            other: 'New Jersey v. T.L.O.',
+            href: 'tlo.html',
+            prompt: 'A purse searched at school vs. a phone searched after an arrest. Which facts make a warrant more necessary in one case than the other?'
+        },
+        sources: [
+            {
+                type: 'constitution', typeLabel: 'Constitution',
+                title: 'Fourth Amendment — papers and effects',
+                excerpt: 'The Amendment protects “persons, houses, papers, and effects” against unreasonable searches and seizures, and says warrants require probable cause.',
+                citation: 'U.S. Const. amend. IV.'
+            },
+            {
+                type: 'historical', typeLabel: 'Case fact',
+                title: 'The stop and the arrest',
+                excerpt: 'On August 22, 2009, a San Diego officer stopped Riley’s car for expired registration tags and learned his license was suspended. Before the car was towed, officers found two loaded handguns under the hood. Riley was arrested, and a smartphone was taken from his pants pocket.',
+                citation: 'Riley v. California, 573 U.S. 373 (2014), Part I-A (facts of the stop and arrest).'
+            },
+            {
+                type: 'historical', typeLabel: 'Case fact',
+                title: 'Two looks at the phone',
+                excerpt: 'At the scene, the officer scrolled through the phone and saw the letters “CK” in front of some words, which he believed stood for “Crip Killers.” About two hours later, at the station, a gang detective looked through the phone and found photos and videos, including a photo of Riley in front of a car police suspected had been used in a shooting.',
+                citation: 'Riley v. California, 573 U.S. 373 (2014), Part I-A (the two searches of the phone).'
+            },
+            {
+                type: 'precedent', typeLabel: 'Earlier case',
+                title: 'Chimel v. California (1969)',
+                excerpt: 'The Court said that when police arrest a person, they may search the person and the area within reach, for two reasons: to remove weapons and to keep evidence from being hidden or destroyed. Riley argues that neither reason applies to data on a phone police already hold.',
+                citation: 'Chimel v. California, 395 U.S. 752 (1969).'
+            },
+            {
+                type: 'precedent', typeLabel: 'Earlier case',
+                title: 'United States v. Robinson (1973)',
+                excerpt: 'An officer arrested a man for driving after his license was taken away, found a crumpled cigarette pack in his coat pocket, opened it, and found heroin. The Court held that a lawful arrest lets police search the person without a warrant and without any extra reason. California argues a phone in a pocket follows the same rule.',
+                citation: 'United States v. Robinson, 414 U.S. 218 (1973).'
+            },
+            {
+                type: 'precedent', typeLabel: 'State court',
+                title: 'People v. Diaz (California, 2011)',
+                excerpt: 'The California Supreme Court held that police may search a cell phone found on a person at the time of arrest, without a warrant. The California Court of Appeal followed Diaz when it upheld the search of Riley’s phone.',
+                citation: 'People v. Diaz, 51 Cal. 4th 84 (2011).'
+            },
+            {
+                type: 'historical', typeLabel: 'Companion case',
+                title: 'Brima Wurie’s flip phone',
+                excerpt: 'In the companion case, Boston police arrested Brima Wurie after an apparent drug sale. At the station, his flip phone kept receiving calls from a number labeled “my house.” Officers opened the phone, used the call log to find his apartment, and later searched it with a warrant. The Court took both cases together.',
+                citation: 'United States v. Wurie, decided with Riley v. California, 573 U.S. 373 (2014).'
+            },
+            {
+                type: 'legal', typeLabel: 'Legal idea',
+                title: 'Exigent circumstances',
+                excerpt: 'Even with a warrant rule, police may act without a warrant in a real emergency: someone is in danger, or evidence is being destroyed right now. The fight is whether an ordinary arrest, with the phone already in police hands, counts as one.',
+                citation: 'Fourth Amendment doctrine on exigency, as discussed in Riley v. California, 573 U.S. 373 (2014).'
             }
         ]
     },

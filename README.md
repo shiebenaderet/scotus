@@ -24,13 +24,13 @@ Hide this case’s holding, vote, and opinion quotes until debrief. Earlier prec
 - **Mahanoy v. B.L. (2021)**: Off-campus student speech
 - **Morse v. Frederick (2007)**: Student speech at a school event (the banner)
 - **New Jersey v. T.L.O. (1985)**: School search of a purse
-- **Payton v. New York (1980)**: Warrantless home arrest
+- **Riley v. California (2014)**: Warrantless search of a cell phone after an arrest
 - **Kennedy v. Bremerton (2022)**: Coach prayer (Free Exercise vs. Establishment)
 - **Brown v. Board of Education (1954)**: Equal protection / segregated schools
 - **Arizona v. United States (2012)**: Federalism / immigration preemption
 - **Washington v. Washington State Commercial Passenger Fishing Vessel Ass’n (1979)**: Treaty fishing rights / Supremacy Clause
 
-The unit driving question (rights vs. community safety) fits Jacobson most directly, and also fits Tinker, T.L.O., Payton, Mahanoy, and Morse. Use each case’s own question for Kennedy, Brown, Arizona, and Fishing Rights.
+The unit driving question (rights vs. community safety) fits Jacobson most directly, and also fits Tinker, T.L.O., Riley, Mahanoy, and Morse. Use each case’s own question for Kennedy, Brown, Arizona, and Fishing Rights.
 
 ## Features
 
@@ -46,7 +46,7 @@ The website case pages and Evidence Vault are the fact-checked source of truth. 
 
 ## Version
 
-Current version: v1.26.3
+Current version: v1.27.0
 
 ## License
 

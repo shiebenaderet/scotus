@@ -136,9 +136,9 @@
     {
       term: "Fourth Amendment",
       meaning:
-        "The part of the Bill of Rights that protects people from unreasonable searches and seizures. It usually requires a warrant based on probable cause — the fight is what “unreasonable” means at school or in a home.",
+        "The part of the Bill of Rights that protects people from unreasonable searches and seizures. It usually requires a warrant based on probable cause — the fight is what “unreasonable” means at school or for a phone.",
       simple:
-        "Protects people from unreasonable searches. Police usually need a warrant and probable cause. The fight is what “unreasonable” means at school or in a home."
+        "Protects people from unreasonable searches. Police usually need a warrant and probable cause. The fight is what “unreasonable” means at school or for a phone."
     },
     {
       term: "Tenth Amendment",
@@ -185,9 +185,9 @@
     {
       term: "warrant",
       meaning:
-        "A judge’s written permission to search a place or arrest someone, usually based on probable cause. Payton asks whether police need one to enter a home for a routine arrest.",
+        "A judge’s written permission to search a place or arrest someone, usually based on probable cause. Riley asks whether police need one to search the information on a phone taken during an arrest.",
       simple:
-        "A judge’s written OK to search or arrest, usually based on probable cause. Payton asks if police need one to enter a home."
+        "A judge’s written OK to search or arrest, usually based on probable cause. Riley asks if police need one to search a phone."
     },
     {
       term: "precedent",
@@ -563,14 +563,14 @@
     }
     var frames = document.getElementById("law-case-frames");
     if (frames && window.CASE_PREP_DATA && typeof window.scotusLawBoxHtml === "function") {
-      var order = ["tinker", "mahanoy", "morse", "jacobson", "tlo", "payton", "kennedy", "brown", "arizona"];
+      var order = ["tinker", "mahanoy", "morse", "jacobson", "tlo", "riley", "kennedy", "brown", "arizona"];
       var hrefs = {
         tinker: "cases/tinker.html",
         jacobson: "cases/jacobson.html",
         mahanoy: "cases/mahanoy.html",
         morse: "cases/morse.html",
         tlo: "cases/tlo.html",
-        payton: "cases/payton.html",
+        riley: "cases/riley.html",
         kennedy: "cases/kennedy.html",
         brown: "cases/brown.html",
         arizona: "cases/arizona.html"

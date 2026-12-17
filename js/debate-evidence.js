@@ -64,6 +64,20 @@ var argumentData = {
         "Getting a warrant is not difficult for police.",
         "A person's home deserves the strongest Fourth Amendment protection."
     ],
+    riley: [
+        "The Fourth Amendment protects a person's papers and effects, and a phone holds both.",
+        "Police may search the things an arrested person is carrying.",
+        "The reasons for searching an arrested person do not fit the information on a phone.",
+        "Evidence on a phone can be erased or locked before police get a warrant.",
+        "A phone holds far more private information than anything a person could carry before.",
+        "Police have always been able to look at the papers and photos an arrested person carries.",
+        "Police had the phone in their hands and had time to ask a judge.",
+        "A phone can warn officers about danger.",
+        "A person can be arrested for a small offense, and then police could read everything.",
+        "Police need one clear rule they can follow during an arrest.",
+        "Searching a phone can show more than searching a whole house.",
+        "The search of the phone helped solve a violent crime."
+    ],
     mahanoy: [
         "Other courts have allowed schools to punish students for criticizing school officials online.",
         "Social media posts can be seen by many students and can spread quickly to cause disruption.",
@@ -167,6 +181,7 @@ var argSortCodeMap = {
     tlo:     { N: 'petitioner', T: 'respondent' },
     brown:   { B: 'petitioner', S: 'respondent' },
     payton:  { P: 'petitioner', N: 'respondent' },
+    riley:   { R: 'petitioner', C: 'respondent' },
     mahanoy: { M: 'petitioner', B: 'respondent' },
     morse:   { M: 'petitioner', F: 'respondent' },
     kennedy: { K: 'petitioner', B: 'respondent' },
