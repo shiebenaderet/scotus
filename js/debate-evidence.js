@@ -30,7 +30,7 @@ var argumentData = {
         "The \"in loco parentis\" principle gives schools authority to act like parents in supervising students.",
         "The search went beyond what was necessary to investigate the original smoking violation.",
         "T.L.O.'s purse was her private property and should have been protected from search.",
-        "The search immediately revealed cigarettes, proving that T.L.O. had lied about not smoking.",
+        "The first look in the purse found cigarettes, after T.L.O. had said she did not smoke at all.",
         "Students should not lose their constitutional rights when they enter school.",
         "Finding rolling papers gave reasonable suspicion that T.L.O. might possess drugs.",
         "The Fourth Amendment protects all people, including students, from unreasonable searches.",
@@ -59,7 +59,7 @@ var argumentData = {
         "The suspect could destroy evidence or flee if police had to wait for a warrant.",
         "There is an important difference between searching a home and entering to arrest someone.",
         "Fewer and fewer states allowed police to enter homes without warrants to make arrests.",
-        "Police can enter homes without warrants in true emergencies.",
+        "Police may already enter without a warrant in an emergency, and officers cannot always tell ahead of time what will count as one.",
         "Throughout American history, police have made home arrests without warrants.",
         "Getting a warrant is not difficult for police.",
         "A person's home deserves the strongest Fourth Amendment protection."
