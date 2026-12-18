@@ -196,7 +196,7 @@ var CASE_PREP_DATA = {
                 textQuick: 'The students want this rule. The school must show a real problem with class. A guess is not enough.'
             },
             respondent: {
-                title: 'Reasonable forecast of disruption',
+                title: 'The school can see trouble coming',
                 text: 'Educators who know their students should be able to step in before a protest explodes. If a reasonably careful principal can see conflict coming, the school may ban the symbol to protect learning.',
                 textSimple: 'The school’s rule: if a careful principal can see conflict coming, the school may ban the symbol before a fight starts.',
                 textQuick: 'The school wants this rule. If a careful principal can see trouble coming, the school may stop it early.'
@@ -914,7 +914,7 @@ var CASE_PREP_DATA = {
         petitioner: { name: 'Mahanoy Area School District', legal: 'Petitioner' },
         respondent: { name: 'B.L. (the student)', legal: 'Respondent' },
         amendment: 'First Amendment — off-campus speech',
-        question: 'May a school punish a student for a vulgar Snapchat posted off campus, on a weekend, that slams school and cheer?',
+        question: 'May a school punish a student for a Snapchat with swear words, posted off campus on a weekend, that slams school and cheer?',
         drivingFrame: 'This case tests whether Tinker’s disruption idea follows students home onto their phones.',
         drivingFrameSimple: 'A student posted on a weekend, off campus. The school punished her. The fight: does the school’s speech power follow her home?',
         drivingFrameQuick: 'B.L. posted on a weekend, away from school. The school punished her anyway. So does a school’s power over speech follow a student home?',
@@ -953,7 +953,7 @@ var CASE_PREP_DATA = {
                 textQuick: 'The school wants this rule. If a post is about school or the team and it hurts the team, the school may punish it.'
             },
             respondent: {
-                title: 'Off campus, parents’ domain',
+                title: 'Off campus is the parents’ job',
                 text: 'Speech from a convenience store on a Saturday is the family’s business. Schools may not punish mere vulgarity or disappointment about tryouts. Tinker required substantial disruption, not hurt feelings.',
                 textSimple: 'B.L.’s rule: Saturday speech off campus belongs to parents. Rude words and hurt feelings are not substantial disruption.',
                 textQuick: 'B.L. wants this rule. A weekend post made away from school belongs to her family. Rude words are not a big problem at school.'
@@ -1367,7 +1367,7 @@ var CASE_PREP_DATA = {
         petitioner: { name: 'Arizona (the State)', legal: 'Petitioner' },
         respondent: { name: 'United States (federal government)', legal: 'Respondent' },
         amendment: 'Supremacy Clause / federalism — not a Bill of Rights “safety vs. rights” case',
-        question: 'May a state copy or add its own immigration crimes and police duties when Congress has already passed its own immigration laws?',
+        question: 'May a state make its own immigration rules when the U.S. government already has them?',
         drivingFrame: 'This case is about who gets to write immigration rules — states or the national government — not about whether immigration is “good” or “bad.”',
         drivingFrameSimple: 'Congress writes national immigration law. Arizona added its own police rules. The fight is who gets to write the rules — not whether immigration is good or bad.',
         drivingFrameQuick: 'This case is about who makes immigration rules. Is it the states or the U.S. government? It is not about whether immigration is good or bad.',
@@ -1406,7 +1406,7 @@ var CASE_PREP_DATA = {
                 textQuick: 'Arizona wants this rule. A state may help enforce U.S. immigration law. Helping is not replacing Congress.'
             },
             respondent: {
-                title: 'Field preemption',
+                title: 'Immigration is a national job',
                 text: 'The Constitution gives Congress naturalization and foreign-affairs power. A second, state-written immigration code — even one that copies federal rules — conflicts with a uniform national system.',
                 textSimple: 'The United States’ rule: immigration is a federal subject. A second set of state rules, even a copy, conflicts with one national system.',
                 textQuick: 'The United States wants this rule. Immigration is a job for the U.S. government. A state may not add its own set of rules, even a copy.'
