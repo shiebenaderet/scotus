@@ -1281,3 +1281,27 @@ html[data-motion="reduce"] :is(.btn, .opt, .level-btn, .case-tab, .btn-primary, 
 .lvl-dots { display: inline-flex; gap: 0.18em; margin-right: 0.45em; vertical-align: 0.05em; }
 .lvl-dots i { display: inline-block; width: 0.5em; height: 0.5em; border-radius: 50%; border: 0.09em solid currentColor; box-sizing: border-box; }
 .lvl-dots i.on { background: currentColor; }
+
+/* ------------------------------------------------------------
+   Navigation cleanup (Dec 17 2026): fewer rules, a compact version control, a grouped Cases menu
+   ------------------------------------------------------------ */
+/* One rule under the case bar's active tab is enough: no accent border under the whole bar */
+.tabbed-content > .case-header { border-bottom: 0; }
+/* The Guiding Question box sat under a second full-width rule right below the section heading */
+.case-section .guiding-question-connection { border-top: 0; }
+/* Version buttons in the case bar: the chosen one shows its name, the others show their dots */
+.case-header .reading-toggle-inline .level-btn { padding: 0 var(--s-2); }
+.case-header .reading-toggle-inline .level-btn .lvl-dots { margin-right: 0; }
+.case-header .reading-toggle-inline .level-btn .lvl-name { display: none; }
+.case-header .reading-toggle-inline .level-btn.active .lvl-name,
+.case-header .reading-toggle-inline .level-btn[aria-pressed="true"] .lvl-name { display: inline; margin-left: 0.45em; }
+/* Cases menu: grouped by the part of the Constitution each case turns on, in two columns */
+.site-header .nav-dropdown[data-menu="cases"] .nav-dropdown-content { min-width: 36rem; max-width: calc(100vw - 2 * var(--s-4)); }
+.nav-dropdown-content .menu-groups { display: grid; grid-template-columns: 1fr 1fr; column-gap: var(--s-2); padding-top: var(--s-1); }
+.nav-dropdown-content .menu-group { padding-bottom: var(--s-2); }
+.nav-dropdown-content .menu-group-name { display: block; padding: var(--s-2) var(--s-4) 2px; font-size: var(--fs-label); font-weight: 400; color: var(--muted); }
+.nav-dropdown-content .menu-all { border-bottom: 0; }
+@media (max-width: 1000px) {
+  .site-header .nav-dropdown[data-menu="cases"] .nav-dropdown-content { min-width: 0; }
+  .nav-dropdown-content .menu-groups { grid-template-columns: 1fr; }
+}

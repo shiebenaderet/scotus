@@ -1,6 +1,6 @@
 // Shared header, footer, save status, and keyboard behavior for every page.
 (function () {
-    var VERSION = 'v1.31.0';
+    var VERSION = 'v1.32.0';
     var READING_KEY = 'scotus-reading-level';
 
     function initDropdowns() {
@@ -335,7 +335,9 @@
             quick.classList.remove('active');
             [quick, simp, std].forEach(function (btn) {
                 wrap.appendChild(btn);
-                btn.innerHTML = levelDots(btn.getAttribute('data-level')) + LEVEL_LABEL[btn.getAttribute('data-level')];
+                var nm = LEVEL_LABEL[btn.getAttribute('data-level')];
+                btn.innerHTML = levelDots(btn.getAttribute('data-level')) + '<span class="lvl-name">' + nm + '</span>';
+                btn.setAttribute('aria-label', nm + ' version'); btn.title = nm;
             });
         });
     }
