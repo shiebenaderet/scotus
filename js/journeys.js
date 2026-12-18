@@ -171,6 +171,48 @@ const caseData = {
             }
         ]
     },
+    riley: {
+        name: "Riley v. California",
+        shortName: "Riley",
+        events: [
+            {
+                date: "August 22, 2009",
+                type: "incident",
+                title: "Police Search a Phone After an Arrest",
+                ruling: null,
+                standard: "A San Diego police officer stopped David Riley for driving with expired registration tags and learned that his license was suspended. Before the car was towed, officers found two loaded handguns under the hood and arrested him. An officer took a smartphone from Riley’s pants pocket and scrolled through it at the scene. About two hours later, a detective looked through its photos and videos at the station. Police did not get a warrant.",
+                simplified: "Police stopped David Riley’s car and found two guns. They arrested him and took the phone from his pocket. An officer looked through it on the street, and a detective looked through its photos and videos two hours later. They did not ask a judge for a warrant.",
+                reasoning: null
+            },
+            {
+                date: "Before trial",
+                type: "district",
+                title: "Trial Court Allows the Phone Evidence",
+                ruling: "favor-respondent",
+                standard: "Riley was charged in connection with a shooting that had happened a few weeks before his arrest. His lawyer asked the trial court to keep out the evidence from the phone. The court refused, ruling that police had made a lawful search incident to arrest. A first trial ended without a verdict. At a second trial, the jury convicted Riley, and he was sentenced to 15 years to life in prison.",
+                simplified: "Riley was charged with taking part in a shooting. His lawyer asked the judge to keep the phone evidence out of the trial. The judge said no, because police may search a person they arrest. Riley was found guilty and sentenced to 15 years to life.",
+                reasoning: "The trial court treated the phone like any other item found on an arrested person."
+            },
+            {
+                date: "2013",
+                type: "appeals",
+                title: "California Court of Appeal Upholds the Conviction",
+                ruling: "favor-respondent",
+                standard: "The California Court of Appeal affirmed. It followed People v. Diaz, a 2011 decision of the California Supreme Court that allowed police to search a cell phone found on a person at the time of arrest. On May 1, 2013, the California Supreme Court declined to review Riley’s case.",
+                simplified: "A California appeals court agreed with the trial judge. It followed an earlier California case that let police search a phone found on an arrested person. California’s highest court chose not to hear the case.",
+                reasoning: "The court of appeal held that People v. Diaz controlled the case."
+            },
+            {
+                date: "June 25, 2014",
+                type: "scotus",
+                title: "Supreme Court Rules for Riley (9-0)",
+                ruling: "favor-petitioner",
+                standard: "The Supreme Court ruled 9-0 that police generally may not search the digital information on a cell phone taken from an arrested person unless they first get a warrant. The Court said the two reasons for searching an arrested person, officer safety and saving evidence, do not justify reading a phone’s data, and that phones hold far more private information than any object a person could carry before. Police may still take the phone and check it for physical dangers, and an emergency can still justify a search without a warrant.",
+                simplified: "The Supreme Court said police must usually get a warrant before they search the information on a phone, even after an arrest. All nine justices agreed. The Court said a phone holds much more of a person’s private life than a wallet or a cigarette pack. Police may still take the phone, and a real emergency can change the rule.",
+                reasoning: "Chief Justice Roberts wrote that the answer to what police must do before searching a phone taken in an arrest is simple: get a warrant."
+            }
+        ]
+    },
     mahanoy: {
         name: "Mahanoy Area School District v. B.L.",
         shortName: "Mahanoy",

@@ -786,6 +786,96 @@ var evidenceSortData = {
                 source: null
             }
         ]
+    },
+    riley: {
+        petitioner: 'Riley',
+        respondent: 'California',
+        facts: [
+            {
+                text: 'Police stopped Riley because the registration tags on his car had expired.',
+                petitionerFeedback: 'The stop was for a minor offense. If any arrest opens a phone, people stopped for small things could have their private lives searched.',
+                respondentFeedback: 'The stop was lawful, and it led police to two loaded guns. Officers did nothing wrong before they reached the phone.',
+                canBeBoth: true,
+                source: 'https://www.oyez.org/cases/2013/13-132'
+            },
+            {
+                text: 'Police found two loaded handguns under the hood of Riley’s car and arrested him.',
+                petitionerFeedback: 'The arrest was for the guns. Nothing about that arrest required reading his messages or looking at his photos.',
+                respondentFeedback: 'This was a lawful arrest for a serious weapons offense, and police may search a person they lawfully arrest.',
+                canBeBoth: true,
+                source: 'https://supreme.justia.com/cases/federal/us/573/373/'
+            },
+            {
+                text: 'The phone was in Riley’s pants pocket when he was arrested.',
+                petitionerFeedback: 'Police could take the phone out of his pocket. Taking it is different from reading what is inside it.',
+                respondentFeedback: 'Police may search what an arrested person is carrying. The phone was on him, so it falls under that rule.',
+                canBeBoth: true,
+                source: 'https://supreme.justia.com/cases/federal/us/573/373/'
+            },
+            {
+                text: 'At the scene, an officer scrolled through the phone and saw the letters "CK" in front of some words.',
+                petitionerFeedback: 'The officer was not looking for a weapon. He was reading Riley’s private messages and contacts.',
+                respondentFeedback: 'A quick look at the scene turned up a sign of gang ties, which matters to officers’ safety during an arrest.',
+                canBeBoth: true,
+                source: 'https://supreme.justia.com/cases/federal/us/573/373/'
+            },
+            {
+                text: 'About two hours after the arrest, a detective looked through the phone’s photos and videos at the police station.',
+                petitionerFeedback: 'Two hours later, at the station, there was no emergency. Police had time to ask a judge for a warrant.',
+                respondentFeedback: 'The phone had already been lawfully taken during the arrest. Looking at it later does not change that.',
+                canBeBoth: true,
+                source: 'https://supreme.justia.com/cases/federal/us/573/373/'
+            },
+            {
+                text: 'Police never asked a judge for a warrant to search the phone.',
+                petitionerFeedback: 'A warrant puts a neutral judge between the police and a person’s private information. No judge ever approved this search.',
+                respondentFeedback: 'No warrant is needed for a search made during a lawful arrest. That has been the rule for a long time.',
+                canBeBoth: false,
+                source: 'https://supreme.justia.com/cases/federal/us/573/373/'
+            },
+            {
+                text: 'The Fourth Amendment protects "persons, houses, papers, and effects" against "unreasonable searches and seizures."',
+                petitionerFeedback: 'A phone holds a person’s papers and is one of a person’s effects. The text covers it directly.',
+                respondentFeedback: 'The Amendment bans only unreasonable searches. Searching an arrested person has long been treated as reasonable.',
+                canBeBoth: true,
+                source: null
+            },
+            {
+                text: 'In United States v. Robinson (1973), the Supreme Court let police open a cigarette pack found in an arrested man’s pocket.',
+                petitionerFeedback: 'A cigarette pack holds a few small items. A phone holds thousands of photos and years of messages. The two are not alike.',
+                respondentFeedback: 'Robinson set a clear rule: police may search what an arrested person is carrying, with no extra reason needed.',
+                canBeBoth: false,
+                source: 'https://supreme.justia.com/cases/federal/us/573/373/'
+            },
+            {
+                text: 'A phone can be erased from far away, or it can lock so that police cannot open it.',
+                petitionerFeedback: 'Police can stop this by turning the phone off, taking out the battery, or putting it in a bag that blocks signals.',
+                respondentFeedback: 'Evidence can be lost in minutes. Waiting for a warrant gives someone time to erase or lock the phone.',
+                canBeBoth: true,
+                source: 'https://supreme.justia.com/cases/federal/us/573/373/'
+            },
+            {
+                text: 'In 2014, the best-selling smartphone could hold millions of pages of text or thousands of pictures.',
+                petitionerFeedback: 'No one could carry that much private information in a pocket before. A phone is a different kind of thing.',
+                respondentFeedback: 'More storage means more evidence of crimes. That is a reason to let police look, not a reason to stop them.',
+                canBeBoth: false,
+                source: 'https://supreme.justia.com/cases/federal/us/573/373/'
+            },
+            {
+                text: 'A photo on the phone showed Riley in front of a car police believed was used in a shooting.',
+                petitionerFeedback: 'The search found evidence, but a search is not made legal by what it turns up. Police could have found the same photo with a warrant.',
+                respondentFeedback: 'The search helped connect a suspect to a shooting. That is exactly the kind of evidence police need quickly.',
+                canBeBoth: true,
+                source: 'https://supreme.justia.com/cases/federal/us/573/373/'
+            },
+            {
+                text: 'California’s courts ruled that the search of Riley’s phone was legal.',
+                petitionerFeedback: 'State courts can be wrong about the U.S. Constitution. That is why Riley asked the Supreme Court to review the case.',
+                respondentFeedback: 'Both California courts that ruled on this search found that it followed the law.',
+                canBeBoth: false,
+                source: 'https://www.oyez.org/cases/2013/13-132'
+            }
+        ]
     }
 };
 

@@ -213,6 +213,7 @@
 .case-btn[data-case="tlo"].selected { background: #2d4a3e; border-color: #2d4a3e; }
 .case-btn[data-case="brown"].selected { background: #5c3d2e; border-color: #5c3d2e; }
 .case-btn[data-case="payton"].selected { background: #4a3b5c; border-color: #4a3b5c; }
+.case-btn[data-case="riley"].selected { background: #4a3b5c; border-color: #4a3b5c; }
 .case-btn[data-case="mahanoy"].selected { background: #3d4a5c; border-color: #3d4a5c; }
 .case-btn[data-case="kennedy"].selected { background: #5c4a3d; border-color: #5c4a3d; }
 .case-btn[data-case="arizona"].selected { background: #5c3d4a; border-color: #5c3d4a; }
@@ -387,6 +388,7 @@
 .card-case-tag.tlo { background: #2d4a3e; }
 .card-case-tag.brown { background: #5c3d2e; }
 .card-case-tag.payton { background: #4a3b5c; }
+.card-case-tag.riley { background: #4a3b5c; }
 .card-case-tag.mahanoy { background: #3d4a5c; }
 .card-case-tag.kennedy { background: #5c4a3d; }
 .card-case-tag.arizona { background: #5c3d4a; }

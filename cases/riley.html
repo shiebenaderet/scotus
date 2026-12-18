@@ -1,0 +1,940 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script>
+    /* Reading settings before first paint (the panel is js/reading-panel.js). ?v=quick|clear|full sets the version. */
+    (function(){var d=document.documentElement,A={size:['normal','large','larger'],spacing:['normal','wide'],font:['atkinson','lexend','opendyslexic','verdana'],contrast:['standard','high'],motion:['system','reduce']},s={},L={quick:'quick',clear:'simplified',full:'standard'},V={quick:'quick',simplified:'clear',standard:'full'},q,v;
+    try{s=JSON.parse(localStorage.getItem('scotus:reading'))||{}}catch(e){}
+    for(var k in A)d.setAttribute('data-'+k,A[k].indexOf(s[k])>-1?s[k]:A[k][0]);
+    q=(location.search.match(/[?&]v=(quick|clear|full)(?:&|$)/)||[])[1];
+    try{if(q)localStorage.setItem('scotus-reading-level',L[q]);v=localStorage.getItem('scotus-reading-level')}catch(e){}
+    d.setAttribute('data-version',V[v]||q||'full')})();
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:wght@400;700&family=Libre+Baskerville:wght@400;700&display=swap">
+    <title>Riley v. California (2014) | SCOTUS Debate Project</title>
+    <link rel="stylesheet" href="../css/styles.css">
+    <link rel="stylesheet" href="../css/case.css">
+    <link rel="stylesheet" href="../css/theme.css">
+</head>
+<body>
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+    <header class="site-header" role="banner">
+        <div class="container header-inner">
+            <a href="../index.html" class="site-logo">
+                <span class="logo-icon">⚖️</span>
+                <span class="logo-text">SCOTUS Debate Project</span>
+            </a>
+            <nav class="header-nav" role="navigation" aria-label="Main navigation">
+                <div class="nav-dropdown" data-menu="cases">
+                    <button class="nav-dropdown-btn" aria-expanded="false" aria-haspopup="true">Cases <span class="dropdown-arrow">&#9662;</span></button>
+                    <div class="nav-dropdown-content">
+                        <a href="../index.html#cases" class="menu-all">All Cases</a>
+                        <a href="../cases/tinker.html">Tinker v. Des Moines <span class="menu-year">(1969)</span></a>
+                        <a href="../cases/mahanoy.html">Mahanoy v. B.L. <span class="menu-year">(2021)</span></a>
+                        <a href="../cases/morse.html">Morse v. Frederick <span class="menu-year">(2007)</span></a>
+                        <a href="../cases/tlo.html">New Jersey v. T.L.O. <span class="menu-year">(1985)</span></a>
+                        <a href="../cases/riley.html">Riley v. California <span class="menu-year">(2014)</span></a>
+                        <a href="../cases/kennedy.html">Kennedy v. Bremerton <span class="menu-year">(2022)</span></a>
+                        <a href="../cases/brown.html">Brown v. Board of Education <span class="menu-year">(1954)</span></a>
+                        <a href="../cases/jacobson.html">Jacobson v. Massachusetts <span class="menu-year">(1905)</span></a>
+                        <a href="../cases/arizona.html">Arizona v. United States <span class="menu-year">(2012)</span></a>
+                        <a href="../cases/fishing-rights.html">Washington v. Fishing Vessel Ass&rsquo;n <span class="menu-year">(1979)</span></a>
+                    </div>
+                </div>
+                <div class="nav-dropdown" data-menu="prepare">
+                    <button class="nav-dropdown-btn" aria-expanded="false" aria-haspopup="true">Prepare <span class="dropdown-arrow">&#9662;</span></button>
+                    <div class="nav-dropdown-content">
+                        <a href="../review.html">Review</a>
+                        <a href="../journeys.html">Case Journeys</a>
+                        <a href="../debate.html">Debate Prep</a>
+                        <a href="../compare.html">Compare (debrief)</a>
+                        <a href="../resources.html">Resources</a>
+                        <a href="../resources.html#law-words">Law words</a>
+                    </div>
+                </div>
+            </nav>
+            <div id="auth-container"></div>
+        </div>
+    </header>
+
+    <main id="main-content" class="tabbed-content">
+        <!-- Case Header -->
+        <section class="case-header">
+            <div class="container">
+                <h1>Riley v. California <span class="case-year">(2014)</span></h1>
+                <div class="case-controls">
+                    <nav class="case-nav tabbed" aria-label="Case sections">
+                        <button class="case-tab active" data-tab="background">Background</button>
+                        <button class="case-tab" data-tab="activity">Argument Sort</button>
+                        <button class="case-tab" data-tab="evidence-vault" id="vault-nav">Evidence Vault</button>
+                        <button class="case-tab" data-tab="today">Today (after debate)</button>
+                    </nav>
+                    <div class="reading-toggle-inline">
+                        <span class="toggle-label">Reading:</span>
+                        <button class="level-btn active" data-level="standard" aria-pressed="true">Standard</button>
+                        <button class="level-btn" data-level="simplified" aria-pressed="false">Simplified</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Background Section -->
+        <section id="background" class="case-section active-tab">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Background Information</h2>
+                    <p class="section-subtitle">Understanding the facts and constitutional questions</p>
+                </div>
+
+                <!-- Guiding Question Connection -->
+                <div class="guiding-question-connection">
+                    <h3>Connecting to Our Guiding Question</h3>
+                    <p><strong>When, if ever, should the government be allowed to limit a person's constitutional rights in order to protect the community?</strong></p>
+
+                    <!-- Standard Version -->
+                    <div class="content-block standard active">
+                        <p>This case asks: Should police be able to limit Fourth Amendment privacy rights (by searching an arrested person&rsquo;s cell phone without a warrant) in order to solve crimes and protect the community? Consider how this case balances the privacy of everything a phone holds against the needs of officers making an arrest.</p>
+                    </div>
+
+                    <!-- Simplified Version -->
+                    <div class="content-block simplified hidden">
+                        <p>This case asks: When police arrest someone, may they look through that person&rsquo;s cell phone without a warrant? A warrant is written permission from a judge. Police say a phone can hold evidence that could be lost. But a phone also holds a person&rsquo;s photos, messages, and private life. When is solving a crime enough reason to skip the judge?</p>
+                    </div>
+
+                    <!-- Quick Version -->
+                    <div class="content-block quick hidden">
+                        <p>This case asks: Can police look through a phone after they arrest someone? They had no warrant. A warrant is permission from a judge. The police wanted to find proof of a crime. But a phone holds a person&rsquo;s private life. So when is solving a crime a good enough reason to skip the judge?</p>
+                    </div>
+                </div>
+
+                <!-- Key People -->
+                <div class="key-people">
+                    <div class="key-people-header">
+                        <span class="key-people-icon">&#128101;</span>
+                        <h3>Key People in This Case</h3>
+                    </div>
+
+                    <!-- Standard Version -->
+                    <div class="content-block standard active">
+                        <div class="key-people-grid">
+                            <div class="person-card">
+                                <div class="person-card-header">
+                                    <div class="person-avatar petitioner">DR</div>
+                                    <span class="person-name">David Riley</span>
+                                    <span class="person-side petitioner">Petitioner</span>
+                                </div>
+                                <div class="person-role">College Student, San Diego</div>
+                                <p class="person-description">A San Diego college student who was pulled over for expired registration tags in 2009. Police arrested him after finding two guns in his car, then looked through his smartphone without a warrant. He argued that the search violated his Fourth Amendment rights.</p>
+                            </div>
+                            <div class="person-card">
+                                <div class="person-card-header">
+                                    <div class="person-avatar neutral">&#128110;</div>
+                                    <span class="person-name">San Diego Police</span>
+                                </div>
+                                <div class="person-role">The Officer and the Detective</div>
+                                <p class="person-description">Officer Charles Dunnigan made the traffic stop and scrolled through the phone at the scene. About two hours later, Detective Duane Malinowski, who worked on gang cases, looked through its photos and videos at the police station. Neither one had a warrant.</p>
+                            </div>
+                            <div class="person-card">
+                                <div class="person-card-header">
+                                    <div class="person-avatar respondent">CA</div>
+                                    <span class="person-name">California</span>
+                                    <span class="person-side respondent">Respondent</span>
+                                </div>
+                                <div class="person-role">The State</div>
+                                <p class="person-description">Defended the search. California argued that police have long been allowed to search the things an arrested person is carrying, and that evidence on a phone can be erased or locked before a warrant arrives.</p>
+                            </div>
+                            <div class="person-card">
+                                <div class="person-card-header">
+                                    <div class="person-avatar petitioner">BW</div>
+                                    <span class="person-name">Brima Wurie</span>
+                                </div>
+                                <div class="person-role">Second Case (Boston)</div>
+                                <p class="person-description">Arrested in Boston in 2007 after police saw what looked like a drug sale. At the station, officers opened his flip phone, saw calls coming in from a number labeled &ldquo;my house,&rdquo; and used the call log to find his apartment. The Supreme Court decided his case, <em>United States v. Wurie</em>, together with Riley&rsquo;s because both asked the same question.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Simplified Version -->
+                    <div class="content-block simplified hidden">
+                        <div class="key-people-grid">
+                            <div class="person-card">
+                                <div class="person-card-header">
+                                    <div class="person-avatar petitioner">DR</div>
+                                    <span class="person-name">David Riley</span>
+                                    <span class="person-side petitioner">Petitioner</span>
+                                </div>
+                                <div class="person-role">College Student, San Diego</div>
+                                <p class="person-description">A college student in San Diego. Police pulled him over in 2009 and arrested him after they found two guns in his car. Then they looked through his smartphone. They did not have a warrant from a judge.</p>
+                            </div>
+                            <div class="person-card">
+                                <div class="person-card-header">
+                                    <div class="person-avatar neutral">&#128110;</div>
+                                    <span class="person-name">San Diego Police</span>
+                                </div>
+                                <div class="person-role">The Officer and the Detective</div>
+                                <p class="person-description">The officer who made the arrest scrolled through the phone on the street. About two hours later, a detective looked through its photos and videos at the police station. Neither one asked a judge first.</p>
+                            </div>
+                            <div class="person-card">
+                                <div class="person-card-header">
+                                    <div class="person-avatar respondent">CA</div>
+                                    <span class="person-name">California</span>
+                                    <span class="person-side respondent">Respondent</span>
+                                </div>
+                                <div class="person-role">The State</div>
+                                <p class="person-description">The state said police may search the things an arrested person is carrying. It said evidence on a phone could be erased or locked while police wait for a warrant.</p>
+                            </div>
+                            <div class="person-card">
+                                <div class="person-card-header">
+                                    <div class="person-avatar petitioner">BW</div>
+                                    <span class="person-name">Brima Wurie</span>
+                                </div>
+                                <div class="person-role">Second Case (Boston)</div>
+                                <p class="person-description">A man arrested in Boston in 2007. Police opened his flip phone at the station and used its call log to find his apartment. The Court heard his case together with Riley&rsquo;s.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Quick Version -->
+                    <div class="content-block quick hidden">
+                        <div class="key-people-grid">
+                            <div class="person-card">
+                                <div class="person-card-header">
+                                    <div class="person-avatar petitioner">DR</div>
+                                    <span class="person-name">David Riley</span>
+                                    <span class="person-side petitioner">Petitioner</span>
+                                </div>
+                                <div class="person-role">College Student, San Diego</div>
+                                <p class="person-description">A college student. Police stopped his car and found two guns. They arrested him. Then they looked through his phone. They had no warrant.</p>
+                            </div>
+                            <div class="person-card">
+                                <div class="person-card-header">
+                                    <div class="person-avatar neutral">&#128110;</div>
+                                    <span class="person-name">San Diego Police</span>
+                                </div>
+                                <div class="person-role">The Officer and the Detective</div>
+                                <p class="person-description">One officer looked at the phone on the street. Two hours later, a detective looked at its photos and videos. They did not ask a judge.</p>
+                            </div>
+                            <div class="person-card">
+                                <div class="person-card-header">
+                                    <div class="person-avatar respondent">CA</div>
+                                    <span class="person-name">California</span>
+                                    <span class="person-side respondent">Respondent</span>
+                                </div>
+                                <div class="person-role">The State</div>
+                                <p class="person-description">The state said police may search what an arrested person is carrying. It said proof on a phone could be erased while police wait.</p>
+                            </div>
+                            <div class="person-card">
+                                <div class="person-card-header">
+                                    <div class="person-avatar petitioner">BW</div>
+                                    <span class="person-name">Brima Wurie</span>
+                                </div>
+                                <div class="person-role">Second Case (Boston)</div>
+                                <p class="person-description">Another man, in Boston. Police opened his flip phone and used it to find his home. The Court looked at both cases together.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Standard Background -->
+                <div class="content-block standard active">
+                    <h3>What Happened?</h3>
+                    <p>Early in the morning on August 22, 2009, a San Diego police officer pulled over a Lexus because its registration tags had expired. The driver was David Riley, a local college student. The officer soon learned that Riley&rsquo;s driver&rsquo;s license had been suspended. He decided to have the car towed, and department rules require officers to list everything inside a car before it is towed. During that check, they found two loaded handguns under the hood. Riley was arrested for having concealed and loaded weapons.</p>
+
+                    <p>The officer searched Riley and took a smartphone from his pants pocket. Standing at the scene, he scrolled through it and noticed that some words in the text messages or the contact list had the letters &ldquo;CK&rdquo; in front of them. He believed the letters stood for &ldquo;Crip Killers,&rdquo; a slang name for members of the Bloods street gang. About two hours later, at the police station, a detective who worked on gang cases went through the phone again. He found photos and videos, including a picture of Riley standing in front of a car that police believed had been used in a shooting a few weeks earlier.</p>
+
+                    <p>No one asked a judge for a warrant at any point. Riley was charged in connection with that shooting. His lawyer asked the trial judge to keep the phone evidence out of the trial, but the judge allowed it. Riley was convicted and sentenced to 15 years to life in prison.</p>
+
+                    <h3>The Big Question</h3>
+                    <p>When police arrest someone, may they search the digital information on that person&rsquo;s cell phone without a warrant?</p>
+
+                    <h3>What You Need to Know</h3>
+                    <p>The Fourth Amendment says:</p>
+                    <blockquote class="constitutional-text">
+                        "The right of the people to be secure in their persons, houses, papers, and effects, against unreasonable searches and seizures, shall not be violated, and no Warrants shall issue, but upon probable cause..."
+                    </blockquote>
+                    <p>This means the government cannot search you or your things without a good reason. Usually, officers need a warrant from a judge.</p>
+                    <p>There is a long-standing exception. When police arrest a person, they may search that person and whatever the person is carrying, without a warrant. This is called a <strong>search incident to arrest</strong>. Courts have given two reasons for it: officers need to find weapons, and they need to keep the person from destroying evidence. The fight in this case is whether that exception covers the information inside a phone.</p>
+
+                    <h3>Important Facts</h3>
+                    <ul>
+                        <li>The traffic stop was for expired registration tags</li>
+                        <li>Police found two loaded handguns under the hood and arrested Riley</li>
+                        <li>The phone was in Riley&rsquo;s pants pocket when he was arrested</li>
+                        <li>An officer scrolled through the phone at the scene; a detective went through its photos and videos about two hours later at the station</li>
+                        <li>Police never asked a judge for a warrant</li>
+                        <li>A photo from the phone was used to connect Riley to an earlier shooting</li>
+                        <li>California&rsquo;s courts said the search was legal, because the phone was on Riley when he was arrested</li>
+                        <li>A second case (Brima Wurie, from Boston) was decided together with Riley&rsquo;s, because police had searched his flip phone without a warrant too</li>
+                    </ul>
+
+                    <h3>Vocabulary</h3>
+                    <div class="vocab-list">
+                        <div class="vocab-item">
+                            <strong>Warrant</strong>: A document signed by a judge that gives police legal permission to arrest someone or search a place or thing
+                        </div>
+                        <div class="vocab-item">
+                            <strong>Probable Cause</strong>: Facts that would make a reasonable person believe a crime was committed, or that evidence of it is in a certain place. It is a higher bar than reasonable suspicion.
+                        </div>
+                        <div class="vocab-item">
+                            <strong>Search Incident to Arrest</strong>: A search of an arrested person and the things that person is carrying. Police may do it without a warrant.
+                        </div>
+                        <div class="vocab-item">
+                            <strong>Exigent Circumstances</strong>: Emergency situations where waiting for a warrant would be dangerous
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Simplified Background -->
+                <div class="content-block simplified hidden">
+                    <h3>What Happened?</h3>
+                    <p>Early on August 22, 2009, a police officer in San Diego pulled over a car because its registration tags had expired. The driver was David Riley, a college student. The officer learned that Riley&rsquo;s license was suspended, so the car had to be towed. Before a car is towed, police check what is inside. They found two loaded handguns under the hood, and they arrested Riley.</p>
+                    <p>The officer took a smartphone from Riley&rsquo;s pants pocket and scrolled through it. He saw the letters &ldquo;CK&rdquo; in front of some words. He believed the letters stood for &ldquo;Crip Killers,&rdquo; a name used by members of a gang. About two hours later, a detective looked through the phone at the police station. He found photos and videos. One photo showed Riley standing in front of a car that police believed had been used in a shooting a few weeks earlier.</p>
+                    <p>The police never asked a judge for a warrant. Riley was charged with taking part in that shooting. The trial judge let the jury see the evidence from the phone. Riley was found guilty and sentenced to 15 years to life in prison.</p>
+                    <p>Riley argued that a phone holds a person&rsquo;s whole private life, so police need a warrant to search it. California argued that police have always been allowed to search what an arrested person is carrying.</p>
+                    <p>A second case was decided together with Riley&rsquo;s. In Boston, police opened Brima Wurie&rsquo;s flip phone without a warrant and used its call log to find his apartment.</p>
+                    <h3>The question</h3>
+                    <p>When police arrest someone, may they search the information on that person&rsquo;s cell phone without a warrant?</p>
+                    <h3>Important facts</h3>
+                    <ul>
+                        <li>The phone was in Riley&rsquo;s pocket when he was arrested.</li>
+                        <li>Police looked through it twice: once on the street, and once two hours later at the station.</li>
+                        <li>Police had no warrant.</li>
+                        <li>Police may search an arrested person and what that person is carrying. The two sides disagree about whether that rule covers what is inside a phone.</li>
+                    </ul>
+                    <h3>Vocabulary</h3>
+                    <div class="vocab-list">
+                        <div class="vocab-item"><strong>Warrant</strong>: Written permission from a judge before police search or make an arrest</div>
+                        <div class="vocab-item"><strong>Probable cause</strong>: Enough facts for a reasonable person to believe a crime happened</div>
+                        <div class="vocab-item"><strong>Search incident to arrest</strong>: A search of an arrested person and what that person is carrying. Police do not need a warrant for it.</div>
+                        <div class="vocab-item"><strong>Exigent circumstances</strong>: An emergency, when waiting for a warrant would be dangerous</div>
+                    </div>
+                </div>
+
+                <!-- Quick Version -->
+                <div class="content-block quick hidden">
+                    <h3>What Happened?</h3>
+                    <p>It was August 22, 2009, in San Diego. A police officer stopped a car. The tags on the car were too old. The driver was David Riley. He was a college student.</p>
+                    <p>The police checked the car. They found two guns under the hood. So they arrested Riley.</p>
+                    <p>Riley had a phone in his pocket. The officer took it and looked through it. He saw the letters &ldquo;CK.&rdquo; He thought the letters were about a gang. Two hours later, a detective looked through the phone too. He found photos and videos. One photo showed Riley by a car. Police thought that car was used in a shooting.</p>
+                    <p>The police did not get a warrant. A warrant is permission from a judge.</p>
+                    <p>The photo was used at Riley&rsquo;s trial. He was found guilty. He was sent to prison for 15 years to life.</p>
+                    <p>Another man, Brima Wurie, had a case like this. Police opened his flip phone with no warrant. The Court looked at both cases together.</p>
+                    <h3>The question</h3>
+                    <p>Can police look through a phone after an arrest if they have no warrant?</p>
+                    <h3>What you need</h3>
+                    <p>The Fourth Amendment protects people&rsquo;s &ldquo;papers, and effects&rdquo; from &ldquo;unreasonable searches.&rdquo; Effects are the things a person owns.</p>
+                    <p>There is one more rule. When police arrest a person, they may search that person. They may search what the person is carrying too. They do not need a warrant for that.</p>
+                    <h3>Important facts</h3>
+                    <ul>
+                        <li>The phone was in Riley&rsquo;s pocket.</li>
+                        <li>Police looked through it two times.</li>
+                        <li>Police had no warrant.</li>
+                    </ul>
+                    <h3>Vocabulary</h3>
+                    <div class="vocab-list">
+                        <div class="vocab-item"><strong>Warrant</strong>: Permission from a judge. Police need it for most searches.</div>
+                        <div class="vocab-item"><strong>Probable cause</strong>: Enough facts to believe a crime happened.</div>
+                        <div class="vocab-item"><strong>Search incident to arrest</strong>: A search of a person who was just arrested. Police do not need a warrant for it.</div>
+                        <div class="vocab-item"><strong>Exigent circumstances</strong>: An emergency. Waiting would be dangerous.</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Argument Activity -->
+        <section id="activity" class="case-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Argument Sorting Activity</h2>
+                    <p class="section-subtitle">Work with your group to sort these arguments</p>
+                </div>
+
+                <div class="activity-instructions">
+                    <p><strong>Instructions:</strong> For each argument, choose which side you would use it for — or “Both.” There is no score. The same fact can help opposite sides. Then rank and steelman in Weigh below.</p>
+
+                    <div class="two-sides-summary standard active">
+                        <h4>The Two Sides</h4>
+                        <div class="two-sides-grid">
+                            <div class="side-box petitioner">
+                                <h5>Riley</h5>
+                                <p>The Fourth Amendment requires police to get a warrant from a judge before searching the information on a cell phone. A phone holds far more of a person&rsquo;s private life than anything else a person could carry.</p>
+                            </div>
+                            <div class="side-box respondent">
+                                <h5>California</h5>
+                                <p>Police have long been allowed to search the things an arrested person is carrying, and a phone should be no different. Requiring a warrant would give suspects or their friends time to erase or lock the evidence.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="two-sides-summary simplified hidden">
+                        <h4>The Two Sides</h4>
+                        <div class="two-sides-grid">
+                            <div class="side-box petitioner">
+                                <h5>Riley</h5>
+                                <p>Police need a warrant before they search the information on a phone. An arrest is enough reason to take the phone. It is not enough reason to read it.</p>
+                            </div>
+                            <div class="side-box respondent">
+                                <h5>California</h5>
+                                <p>Police may search what an arrested person is carrying, and that includes a phone. A warrant delay lets evidence be erased or locked.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Quick Version -->
+                    <div class="two-sides-summary quick hidden">
+                        <h4>The Two Sides</h4>
+                        <div class="two-sides-grid">
+                            <div class="side-box petitioner">
+                                <h5>Riley</h5>
+                                <p>Police need a warrant to look through a phone. A phone holds a person&rsquo;s private life.</p>
+                            </div>
+                            <div class="side-box respondent">
+                                <h5>California</h5>
+                                <p>Police may search what an arrested person is carrying. A phone is one of those things. Waiting could let the proof be erased.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="argument-sorting-table">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Argument</th>
+                                <th>Answer</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr data-correct-answer="R" data-explanation="This supports Riley's position that the information on a phone is exactly what the Fourth Amendment was written to protect.">
+                                <td>The Fourth Amendment protects a person's papers and effects, and a phone holds both.
+                                <span class="argument-evidence"><strong>Evidence:</strong> The Fourth Amendment, ratified in <strong>1791</strong>, protects "persons, houses, papers, and effects." The Founders wrote it after British officers used general warrants, called writs of assistance, to rummage through colonists' homes and belongings looking for evidence of any crime.</span></td>
+                                <td>
+                                    <select aria-label="Select which side this argument helps: Riley or California">
+                                        <option value="">Choose...</option>
+                                        <option value="R">Helps Riley</option>
+                                        <option value="C">Helps California</option>
+                                    </select>
+                                    <span class="answer-cell" aria-live="polite" aria-atomic="true"></span>
+                                </td>
+                            </tr>
+                            <tr data-correct-answer="C" data-explanation="This precedent supports California's position that a search during an arrest does not need a warrant.">
+                                <td>Police may search the things an arrested person is carrying.
+                                <span class="argument-evidence"><strong>Evidence:</strong> In <em>United States v. Robinson</em> (<strong>1973</strong>), an officer arrested a man for driving after his license had been taken away, felt a crumpled cigarette pack in his coat pocket, opened it, and found heroin. The Supreme Court said the search was legal. An arrest by itself gives police the power to search the person, with <strong>no warrant</strong> and no extra reason needed.</span></td>
+                                <td>
+                                    <select>
+                                        <option value="">Choose...</option>
+                                        <option value="R">Helps Riley</option>
+                                        <option value="C">Helps California</option>
+                                    </select>
+                                    <span class="answer-cell"></span>
+                                </td>
+                            </tr>
+                            <tr data-correct-answer="R" data-explanation="This supports Riley's argument that the old exception should not stretch to cover digital data.">
+                                <td>The reasons for searching an arrested person do not fit the information on a phone.
+                                <span class="argument-evidence"><strong>Evidence:</strong> In <em>Chimel v. California</em> (<strong>1969</strong>), the Supreme Court gave two reasons for searching an arrested person without a warrant: to find <strong>weapons</strong>, and to stop the person from <strong>destroying evidence</strong>. Data on a phone cannot hurt an officer. Police can still check the phone itself, for example for a razor blade hidden in its case.</span></td>
+                                <td>
+                                    <select>
+                                        <option value="">Choose...</option>
+                                        <option value="R">Helps Riley</option>
+                                        <option value="C">Helps California</option>
+                                    </select>
+                                    <span class="answer-cell"></span>
+                                </td>
+                            </tr>
+                            <tr data-correct-answer="C" data-explanation="This supports California's argument that waiting for a warrant can cost police the evidence.">
+                                <td>Evidence on a phone can be erased or locked before police get a warrant.
+                                <span class="argument-evidence"><strong>Evidence:</strong> California pointed to two dangers. With <strong>remote wiping</strong>, someone sends a signal that erases a phone from far away. With <strong>encryption</strong>, a phone that locks can become almost impossible to open. The state argued that the only sure way to save the evidence is to look right away.</span></td>
+                                <td>
+                                    <select>
+                                        <option value="">Choose...</option>
+                                        <option value="R">Helps Riley</option>
+                                        <option value="C">Helps California</option>
+                                    </select>
+                                    <span class="answer-cell"></span>
+                                </td>
+                            </tr>
+                            <tr data-correct-answer="R" data-explanation="This supports Riley's core argument that a phone is different from a wallet or a cigarette pack.">
+                                <td>A phone holds far more private information than anything a person could carry before.
+                                <span class="argument-evidence"><strong>Evidence:</strong> In 2014, the best-selling smartphone held <strong>16 gigabytes</strong>. That is room for millions of pages of text, thousands of pictures, or hundreds of videos. The average smartphone user had <strong>33 apps</strong>, and together they can show a person's messages, photos, contacts, calendar, and web searches going back years.</span></td>
+                                <td>
+                                    <select>
+                                        <option value="">Choose...</option>
+                                        <option value="R">Helps Riley</option>
+                                        <option value="C">Helps California</option>
+                                    </select>
+                                    <span class="answer-cell"></span>
+                                </td>
+                            </tr>
+                            <tr data-correct-answer="C" data-explanation="This supports California's argument that a phone holds the same kinds of things police could already search.">
+                                <td>Police have always been able to look at the papers and photos an arrested person carries.
+                                <span class="argument-evidence"><strong>Evidence:</strong> Before cell phones, courts let officers look through a <strong>wallet</strong>, an <strong>address book</strong>, or a purse found on an arrested person. California argued that a photo is a photo, whether it is printed in a wallet or saved on a screen, and a contact list is an address book in a new form.</span></td>
+                                <td>
+                                    <select>
+                                        <option value="">Choose...</option>
+                                        <option value="R">Helps Riley</option>
+                                        <option value="C">Helps California</option>
+                                    </select>
+                                    <span class="answer-cell"></span>
+                                </td>
+                            </tr>
+                            <tr data-correct-answer="R" data-explanation="This supports Riley's argument that requiring a warrant would not have cost police anything in this case.">
+                                <td>Police had the phone in their hands and had time to ask a judge.
+                                <span class="argument-evidence"><strong>Evidence:</strong> The detective went through Riley's photos and videos about <strong>two hours</strong> after the arrest, at the police station. By then Riley could not touch the phone. Police can turn a phone off, take out its battery, or put it in a bag that blocks signals. In some places, officers e-mail a warrant request to a judge and get an answer in <strong>less than 15 minutes</strong>.</span></td>
+                                <td>
+                                    <select>
+                                        <option value="">Choose...</option>
+                                        <option value="R">Helps Riley</option>
+                                        <option value="C">Helps California</option>
+                                    </select>
+                                    <span class="answer-cell"></span>
+                                </td>
+                            </tr>
+                            <tr data-correct-answer="C" data-explanation="This supports California's argument that officer safety is a reason to look at a phone right away.">
+                                <td>A phone can warn officers about danger.
+                                <span class="argument-evidence"><strong>Evidence:</strong> California and the United States argued that a quick look at recent calls or texts could show officers that <strong>friends of the arrested person are on their way</strong> to the scene. Keeping officers safe is one of the two main reasons police may search an arrested person without a warrant.</span></td>
+                                <td>
+                                    <select>
+                                        <option value="">Choose...</option>
+                                        <option value="R">Helps Riley</option>
+                                        <option value="C">Helps California</option>
+                                    </select>
+                                    <span class="answer-cell"></span>
+                                </td>
+                            </tr>
+                            <tr data-correct-answer="R" data-explanation="This supports Riley's argument that California's rule would reach far too many people.">
+                                <td>A person can be arrested for a small offense, and then police could read everything.
+                                <span class="argument-evidence"><strong>Evidence:</strong> Riley was pulled over for <strong>expired registration tags</strong>. Under California's rule, any arrest would open the whole phone, even an arrest for a minor offense. Nearly <strong>three-quarters</strong> of smartphone users said they are within five feet of their phones most of the time, so almost every arrested person would be carrying one.</span></td>
+                                <td>
+                                    <select>
+                                        <option value="">Choose...</option>
+                                        <option value="R">Helps Riley</option>
+                                        <option value="C">Helps California</option>
+                                    </select>
+                                    <span class="answer-cell"></span>
+                                </td>
+                            </tr>
+                            <tr data-correct-answer="C" data-explanation="This supports California's argument that a simple rule works better than judging each phone case by case.">
+                                <td>Police need one clear rule they can follow during an arrest.
+                                <span class="argument-evidence"><strong>Evidence:</strong> In <em>Robinson</em>, the Supreme Court said the power to search an arrested person does not depend on what a court later decides about that one arrest. California argued that a rule saying &ldquo;you may search what the person is carrying&rdquo; is easy to follow, and a rule with different answers for different kinds of data is not.</span></td>
+                                <td>
+                                    <select>
+                                        <option value="">Choose...</option>
+                                        <option value="R">Helps Riley</option>
+                                        <option value="C">Helps California</option>
+                                    </select>
+                                    <span class="answer-cell"></span>
+                                </td>
+                            </tr>
+                            <tr data-correct-answer="R" data-explanation="This supports Riley's argument that a phone deserves at least as much protection as a home.">
+                                <td>Searching a phone can show more than searching a whole house.
+                                <span class="argument-evidence"><strong>Evidence:</strong> A phone holds things people once kept at home, such as letters, bank records, and photo albums. It also holds things no house ever held, such as a record of <strong>where the person has been</strong> and what the person has searched for online. Police usually need a warrant to search a house.</span></td>
+                                <td>
+                                    <select>
+                                        <option value="">Choose...</option>
+                                        <option value="R">Helps Riley</option>
+                                        <option value="C">Helps California</option>
+                                    </select>
+                                    <span class="answer-cell"></span>
+                                </td>
+                            </tr>
+                            <tr data-correct-answer="C" data-explanation="This supports California's argument that quick access to a phone protects the community.">
+                                <td>The search of the phone helped solve a violent crime.
+                                <span class="argument-evidence"><strong>Evidence:</strong> Tests suggested that the guns found in Riley's car had been used in a shooting a few weeks earlier, when several shots were fired at a passing car. A <strong>photo on the phone</strong> showed Riley in front of the car police believed the shooters had used. California argued that phones are often the best evidence in gang cases.</span></td>
+                                <td>
+                                    <select>
+                                        <option value="">Choose...</option>
+                                        <option value="R">Helps Riley</option>
+                                        <option value="C">Helps California</option>
+                                    </select>
+                                    <span class="answer-cell"></span>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <!-- Key Terms for Arguments -->
+        <section id="key-terms" class="case-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Key Terms for Arguments</h2>
+                    <p class="section-subtitle">Important concepts to understand when debating this case</p>
+                </div>
+
+                <div class="content-block standard active">
+                    <div class="key-terms-list">
+                        <div class="key-term-item">
+                            <strong>Search Incident to Arrest</strong>
+                            <p>A search police may make, without a warrant, of a person they have just arrested and of the things that person is carrying. Courts allow it so officers can find weapons and keep evidence from being destroyed.</p>
+                        </div>
+                        <div class="key-term-item">
+                            <strong>Exigent Circumstances</strong>
+                            <p>Emergency situations where waiting for a warrant would be dangerous. Examples include: someone's life is in danger, evidence is being destroyed, or a suspect is fleeing.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="content-block simplified hidden">
+                    <div class="key-terms-list">
+                        <div class="key-term-item">
+                            <strong>Search incident to arrest</strong>
+                            <p>A search of a person who was just arrested, and of what that person is carrying. Police do not need a warrant. The reasons are to find weapons and to keep evidence from being destroyed.</p>
+                        </div>
+                        <div class="key-term-item">
+                            <strong>Exigent circumstances (an emergency)</strong>
+                            <p>A time when waiting for a warrant would be dangerous. For example, someone could get hurt, evidence could be destroyed, or a suspect could escape.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Quick Version -->
+                <div class="content-block quick hidden">
+                    <div class="key-terms-list">
+                        <div class="key-term-item">
+                            <strong>Search incident to arrest</strong>
+                            <p>A search of a person who was just arrested. Police look for weapons. They look for proof that could be destroyed. They do not need a warrant.</p>
+                        </div>
+                        <div class="key-term-item">
+                            <strong>Exigent circumstances (an emergency)</strong>
+                            <p>A time when police cannot wait. Someone could get hurt. Or proof could be destroyed.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Evidence Vault -->
+        <section id="evidence-vault" class="case-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Evidence Vault</h2>
+                    <p class="section-subtitle">Real sources to build your debate arguments</p>
+                </div>
+
+                <div class="evidence-vault-locked" id="vault-locked">
+                    <div class="vault-lock-icon">&#128274;</div>
+                    <h3>Complete the Argument Sort to Unlock</h3>
+                    <p>Finish the Argument Sort above, then open the Evidence Vault for real case sources.</p>
+                </div>
+
+                <div class="evidence-vault-content" id="vault-content">
+                    <div class="vault-intro">
+                        <strong>Welcome to the Evidence Vault!</strong> Start with the Sort Challenge below to practice interpreting facts, then analyze real case sources to build your debate arguments. You'll need at least <strong>two sources</strong> that support your side.
+                    </div>
+
+                    <!-- Evidence Sort Challenge -->
+                    <div class="evidence-sort-container" id="evidence-sort"></div>
+
+                    <!-- Analyze the Sources -->
+                    <div class="vault-section-header" id="vault-sources-header">
+                        <h3>Analyze the Sources</h3>
+                        <p>Read each excerpt carefully. Decide which side of the case it supports — or if it could be used by both sides.</p>
+                    </div>
+
+                    <div class="source-cards-grid">
+                        <div class="source-flip-card" onclick="this.classList.toggle('flipped')">
+                            <div class="source-flip-inner">
+                                <div class="source-front">
+                                    <div class="source-card-header">
+                                        <span class="source-type-tag legal">Legal Analysis</span>
+                                        <span class="source-side-label side-respondent">California/Police</span>
+                                    </div>
+                                    <h4>Searching an Arrested Person</h4>
+                                    <div class="source-excerpt">California relied on a long line of cases that let police search a person they have just arrested, and the things that person is carrying, without a warrant. In an earlier case, the Supreme Court approved the search of a cigarette pack found in an arrested man&rsquo;s coat pocket.</div>
+                                    <div class="source-flip-cta">Click to analyze &rarr;</div>
+                                </div>
+                                <div class="source-back">
+                                    <div class="source-back-label">Analysis</div>
+                                    <h4>Searching an Arrested Person</h4>
+                                    <div class="source-back-question">What does this show &amp; who does it help?</div>
+                                    <div class="source-back-analysis">This source helps <strong>California</strong>. If police may open a cigarette pack, a wallet, or an address book found on an arrested person, the state says a phone found in a pocket should follow the same rule. The phone was on Riley when he was arrested.</div>
+                                    <div class="source-citation">"Riley v. California, 573 U.S. 373 (2014)." Justia U.S. Supreme Court, supreme.justia.com/cases/federal/us/573/373/.</div>
+                                    <div class="source-back-cta">Click to flip back</div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="source-flip-card" onclick="this.classList.toggle('flipped')">
+                            <div class="source-flip-inner">
+                                <div class="source-front">
+                                    <div class="source-card-header">
+                                        <span class="source-type-tag legal">Legal Analysis</span>
+                                        <span class="source-side-label side-respondent">California/Police</span>
+                                    </div>
+                                    <h4>Evidence That Can Disappear</h4>
+                                    <div class="source-excerpt">California and the United States warned that evidence on a phone is easy to lose. A phone can be erased by a signal sent from somewhere else, and a phone that locks may be protected by encryption that police cannot break.</div>
+                                    <div class="source-flip-cta">Click to analyze &rarr;</div>
+                                </div>
+                                <div class="source-back">
+                                    <div class="source-back-label">Analysis</div>
+                                    <h4>Evidence That Can Disappear</h4>
+                                    <div class="source-back-question">What does this show &amp; who does it help?</div>
+                                    <div class="source-back-analysis">This source helps <strong>California</strong>. One reason police may search an arrested person is to keep evidence from being destroyed. If phone evidence can vanish while officers wait for a judge, the state says officers need to be able to look right away.</div>
+                                    <div class="source-citation">"Riley v. California, 573 U.S. 373 (2014)." Justia U.S. Supreme Court, supreme.justia.com/cases/federal/us/573/373/.</div>
+                                    <div class="source-back-cta">Click to flip back</div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="source-flip-card" onclick="this.classList.toggle('flipped')">
+                            <div class="source-flip-inner">
+                                <div class="source-front">
+                                    <div class="source-card-header">
+                                        <span class="source-type-tag legal">Legal Analysis</span>
+                                        <span class="source-side-label side-respondent">California/Police</span>
+                                    </div>
+                                    <h4>What California&rsquo;s Courts Decided</h4>
+                                    <div class="source-excerpt">California&rsquo;s courts ruled that the search of Riley&rsquo;s phone was legal. They followed a 2011 decision of the California Supreme Court, <em>People v. Diaz</em>, which allowed police to search a cell phone found on a person at the time of arrest.</div>
+                                    <div class="source-flip-cta">Click to analyze &rarr;</div>
+                                </div>
+                                <div class="source-back">
+                                    <div class="source-back-label">Analysis</div>
+                                    <h4>What California&rsquo;s Courts Decided</h4>
+                                    <div class="source-back-question">What does this show &amp; who does it help?</div>
+                                    <div class="source-back-analysis">This source helps <strong>California</strong>. The judges who first looked at this search, in the trial court and the state appeals court, agreed that it was a lawful search made during an arrest. Riley is asking the Supreme Court to overturn them.</div>
+                                    <div class="source-citation">"Riley v. California." Oyez, www.oyez.org/cases/2013/13-132.</div>
+                                    <div class="source-back-cta">Click to flip back</div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="source-flip-card" onclick="this.classList.toggle('flipped')">
+                            <div class="source-flip-inner">
+                                <div class="source-front">
+                                    <div class="source-card-header">
+                                        <span class="source-type-tag legal">Legal Analysis</span>
+                                        <span class="source-side-label side-petitioner">Riley/Privacy</span>
+                                    </div>
+                                    <h4>How Much a Phone Holds</h4>
+                                    <div class="source-excerpt">Riley&rsquo;s lawyers argued that a smartphone is unlike anything a person could carry in the past. It can hold years of messages, thousands of photos, a calendar, a contact list, and a record of the websites a person has visited.</div>
+                                    <div class="source-flip-cta">Click to analyze &rarr;</div>
+                                </div>
+                                <div class="source-back">
+                                    <div class="source-back-label">Analysis</div>
+                                    <h4>How Much a Phone Holds</h4>
+                                    <div class="source-back-question">What does this show &amp; who does it help?</div>
+                                    <div class="source-back-analysis">This source helps <strong>Riley</strong>. A cigarette pack or a wallet holds a few items. A phone can hold a person&rsquo;s whole private life. Riley says that a rule written for pockets should not open all of that to the police without a judge&rsquo;s permission.</div>
+                                    <div class="source-citation">"Riley v. California." SCOTUSblog, www.scotusblog.com/case-files/cases/riley-v-california/.</div>
+                                    <div class="source-back-cta">Click to flip back</div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="source-flip-card" onclick="this.classList.toggle('flipped')">
+                            <div class="source-flip-inner">
+                                <div class="source-front">
+                                    <div class="source-card-header">
+                                        <span class="source-type-tag legal">Legal Analysis</span>
+                                        <span class="source-side-label side-petitioner">Riley/Privacy</span>
+                                    </div>
+                                    <h4>The Two Reasons Do Not Apply</h4>
+                                    <div class="source-excerpt">Riley argued that police search an arrested person for two reasons: to find weapons and to stop evidence from being destroyed. Once officers have taken the phone away, the information on it cannot hurt them, and the arrested person can no longer reach it.</div>
+                                    <div class="source-flip-cta">Click to analyze &rarr;</div>
+                                </div>
+                                <div class="source-back">
+                                    <div class="source-back-label">Analysis</div>
+                                    <h4>The Two Reasons Do Not Apply</h4>
+                                    <div class="source-back-question">What does this show &amp; who does it help?</div>
+                                    <div class="source-back-analysis">This source helps <strong>Riley</strong>. He does not say police must give the phone back. He says they may take it, keep it safe, and then ask a judge for a warrant. The detective searched his phone about two hours after the arrest, at the station.</div>
+                                    <div class="source-citation">"Riley v. California, 573 U.S. 373 (2014)." Justia U.S. Supreme Court, supreme.justia.com/cases/federal/us/573/373/.</div>
+                                    <div class="source-back-cta">Click to flip back</div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="source-flip-card" onclick="this.classList.toggle('flipped')">
+                            <div class="source-flip-inner">
+                                <div class="source-front">
+                                    <div class="source-card-header">
+                                        <span class="source-type-tag legal">Legal Analysis</span>
+                                        <span class="source-side-label side-petitioner">Riley/Privacy</span>
+                                    </div>
+                                    <h4>A Traffic Stop for Expired Tags</h4>
+                                    <div class="source-excerpt">The stop that led to the search began because the registration tags on Riley&rsquo;s car had expired. Police learned his license was suspended, searched the car before towing it, found two guns, and arrested him. Only then did they take the phone.</div>
+                                    <div class="source-flip-cta">Click to analyze &rarr;</div>
+                                </div>
+                                <div class="source-back">
+                                    <div class="source-back-label">Analysis</div>
+                                    <h4>A Traffic Stop for Expired Tags</h4>
+                                    <div class="source-back-question">What does this show &amp; who does it help?</div>
+                                    <div class="source-back-analysis">This source helps <strong>Riley</strong>. Police may arrest people for many kinds of offenses, large and small. If any arrest lets officers read a phone without a warrant, Riley argues, a great many people could have their private lives searched.</div>
+                                    <div class="source-citation">"Riley v. California." Oyez, www.oyez.org/cases/2013/13-132.</div>
+                                    <div class="source-back-cta">Click to flip back</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Connecting to Today -->
+        <section id="today" class="case-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Connecting to Today</h2>
+                    <p class="section-subtitle">How these constitutional questions still matter</p>
+                </div>
+
+                <div class="content-block standard active">
+                    <p>The Fourth Amendment questions in this case remain highly relevant today. Consider these modern situations:</p>
+
+                    <div class="current-events-grid">
+                        <div class="event-item">
+                            <span class="event-tag">Technology</span>
+                            <h3>Where Your Phone Has Been</h3>
+                            <p>A phone connects to cell towers all day, and the phone company keeps a record. In 2018, in <em>Carpenter v. United States</em>, the Supreme Court ruled 5&ndash;4 that police generally need a warrant to get a person&rsquo;s past location records from a phone company.</p>
+                            <p class="event-note">Think about: Is a record of everywhere you have been more private, or less private, than the photos on your phone?</p>
+                        </div>
+
+                        <div class="event-item">
+                            <span class="event-tag">Police Policy</span>
+                            <h3>Everyone Near the Crime</h3>
+                            <p>With a &ldquo;geofence&rdquo; request, police ask a company for the location data of every phone that was near a crime scene. In June 2026, in <em>Chatrie v. United States</em>, the Supreme Court ruled 6&ndash;3 that getting a person&rsquo;s location data this way is a search under the Fourth Amendment.</p>
+                            <p class="event-note">Think about: Should police be able to collect data on many people in order to find one suspect?</p>
+                        </div>
+
+                        <div class="event-item">
+                            <span class="event-tag">Current Debate</span>
+                            <h3>Phones at the Border</h3>
+                            <p>At the border, agents may inspect every traveler&rsquo;s bags, and they may search phones and laptops too. Lower courts disagree about whether agents need a warrant for a phone. In 2026, a Texas lawyer whose phone was searched at the border several times asked the Supreme Court to settle the question.</p>
+                            <p class="event-note">Think about: Should the rule for searching a phone be different at an airport or a border crossing than on a city street?</p>
+                        </div>
+                    </div>
+
+                    <h3>Discussion Questions</h3>
+                    <ul>
+                        <li>Should the rules for searching a phone be different for serious crimes like a shooting versus a traffic offense?</li>
+                        <li>How do you balance giving police the tools they need to solve crimes with protecting what people keep on their phones?</li>
+                        <li>If police already have a good reason to arrest someone, why should they have to wait for a judge before reading that person&rsquo;s phone?</li>
+                    </ul>
+                </div>
+
+                <div class="content-block simplified hidden">
+                    <p>The questions in this case still come up. Here are three real examples.</p>
+
+                    <div class="current-events-grid">
+                        <div class="event-item">
+                            <span class="event-tag">Technology</span>
+                            <h3>Where Your Phone Has Been</h3>
+                            <p>A phone connects to cell towers all day. The phone company keeps a record of where it has been. In 2018, in <em>Carpenter v. United States</em>, the Supreme Court said police usually need a warrant to get those records.</p>
+                            <p class="event-note">Think about: Is a record of everywhere you have been more private than your photos?</p>
+                        </div>
+
+                        <div class="event-item">
+                            <span class="event-tag">Police Policy</span>
+                            <h3>Everyone Near the Crime</h3>
+                            <p>Sometimes police ask a company for the location of every phone that was near a crime. In June 2026, in <em>Chatrie v. United States</em>, the Supreme Court said that getting a person&rsquo;s location this way is a search under the Fourth Amendment.</p>
+                            <p class="event-note">Think about: Should police collect data on many people to find one suspect?</p>
+                        </div>
+
+                        <div class="event-item">
+                            <span class="event-tag">Current Debate</span>
+                            <h3>Phones at the Border</h3>
+                            <p>At the border, agents may inspect travelers&rsquo; bags. They may search phones too. Lower courts disagree about whether agents need a warrant for a phone. In 2026, a man whose phone was searched at the border asked the Supreme Court to decide.</p>
+                            <p class="event-note">Think about: Should the rule for a phone be different at a border than on a city street?</p>
+                        </div>
+                    </div>
+
+                    <h3>Discussion Questions</h3>
+                    <ul>
+                        <li>Should the rule for searching a phone change when the crime is more serious?</li>
+                        <li>How can police solve crimes and still keep phones private?</li>
+                        <li>If police have a good reason to arrest someone, why should they ask a judge before reading the phone?</li>
+                    </ul>
+                </div>
+
+                <!-- Quick Version -->
+                <div class="content-block quick hidden">
+                    <p>These questions still come up. Here are three real examples.</p>
+
+                    <div class="current-events-grid">
+                        <div class="event-item">
+                            <span class="event-tag">Technology</span>
+                            <h3>Where Your Phone Has Been</h3>
+                            <p>A phone company keeps a record of where a phone has been. In 2018, the Supreme Court said police most often need a warrant to get those records.</p>
+                            <p class="event-note">Think about: Is a record of where you have been more private than your photos?</p>
+                        </div>
+
+                        <div class="event-item">
+                            <span class="event-tag">Police Policy</span>
+                            <h3>Everyone Near the Crime</h3>
+                            <p>Police can ask a company which phones were near a crime. In June 2026, the Supreme Court said that getting a person&rsquo;s location this way is a search.</p>
+                            <p class="event-note">Think about: Should police get data on many people to find one person?</p>
+                        </div>
+
+                        <div class="event-item">
+                            <span class="event-tag">Current Debate</span>
+                            <h3>Phones at the Border</h3>
+                            <p>Agents at the border may look in bags. They may search phones too. Courts do not agree about phones. In 2026, a man asked the Supreme Court to decide.</p>
+                            <p class="event-note">Think about: Should the rule for a phone be different at a border?</p>
+                        </div>
+                    </div>
+
+                    <h3>Discussion Questions</h3>
+                    <ul>
+                        <li>Should the rule change when the crime is worse?</li>
+                        <li>How can police solve crimes and still keep phones private?</li>
+                        <li>If police have a good reason to arrest someone, why should they ask a judge before they read the phone?</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Resources Preview -->
+        <section id="resources" class="case-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Additional Resources</h2>
+                    <p class="section-subtitle">Go deeper with these resources</p>
+                </div>
+
+                <div class="resources-preview">
+                    <div class="resource-item">
+                        <span class="resource-tag">Audio</span>
+                        <h3>Oyez Case Summary and Audio</h3>
+                        <a href="https://www.oyez.org/cases/2013/13-132" target="_blank" rel="noopener" class="resource-link">Listen Now →</a>
+                    </div>
+                    <div class="resource-item">
+                        <span class="resource-tag">Document</span>
+                        <h3>Justia Full Opinion</h3>
+                        <a href="https://supreme.justia.com/cases/federal/us/573/373/" target="_blank" rel="noopener" class="resource-link">Read Now →</a>
+                    </div>
+                    <div class="resource-item">
+                        <span class="resource-tag">Document</span>
+                        <h3>Cornell Law School Opinion Text</h3>
+                        <a href="https://www.law.cornell.edu/supremecourt/text/13-132" target="_blank" rel="noopener" class="resource-link">Read Now →</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer role="contentinfo">
+        <div class="container">
+            <p><a href="../index.html">← Back to All Cases</a></p>
+            <p>&copy; 2026 SCOTUS Debate Project</p>
+            <p class="site-version">v1.27.0</p>
+        </div>
+    </footer>
+
+    <script src="../js/site-chrome.js"></script>
+    <script src="../js/reading-panel.js"></script>
+    <script src="../js/case-prep-data.js"></script>
+    <script src="../js/case-prep.js"></script>
+    <script src="../js/legal-glossary.js"></script>
+    <script src="../js/script.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/10.12.0/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/10.12.0/firebase-auth-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/10.12.0/firebase-firestore-compat.js"></script>
+    <script src="../js/firebase-init.js"></script>
+    <script src="../js/evidence-sort.js"></script>
+</body>
+</html>
