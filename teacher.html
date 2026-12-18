@@ -450,6 +450,14 @@
             color: #5A554E;
             margin: 0 0 8px;
         }
+            .print-picker fieldset { border: 0; padding: 0; margin: 0 0 1rem; }
+        .print-picker legend { font-weight: 700; margin-bottom: .35rem; padding: 0; }
+        .print-picker .pp-row { display: flex; flex-wrap: wrap; gap: .4rem 1.25rem; }
+        .print-picker label { display: inline-flex; align-items: center; gap: .4rem; cursor: pointer; }
+        .print-picker input { width: 1.1rem; height: 1.1rem; }
+        .print-picker .pp-links { font-size: .9rem; margin: .4rem 0 0; }
+        .print-picker .pp-link { background: none; border: 0; padding: 0; margin-right: .75rem; font: inherit; text-decoration: underline; cursor: pointer; color: inherit; }
+        #pp-note { margin-left: .75rem; font-weight: 600; }
     </style>
     <link rel="stylesheet" href="css/theme.css">
 </head>
@@ -538,7 +546,7 @@
                 <!-- WHAT'S NEW -->
                 <div class="section-head">
                     <h2>What's on the Site Now</h2>
-                    <p>Matches the student site as of v1.28.1: the Reading panel with Quick, Clear, and Full versions, Know the Law boxes, tap-to-open law-word tips, the Legal Vocabulary resource, and Find Your Sources in each Evidence Vault</p>
+                    <p>Matches the student site as of v1.29.0: the Reading panel with Quick, Clear, and Full versions, Know the Law boxes, tap-to-open law-word tips, the Legal Vocabulary resource, and Find Your Sources in each Evidence Vault</p>
                 </div>
 
                 <div class="whats-new">
@@ -614,7 +622,7 @@
                 <div class="overview-section">
                     <h3>Planned Improvements</h3>
                     <ul>
-                        <li><strong>Printable Handouts (next):</strong> Paper versions of each case&rsquo;s reading, argument sort and source cards, at Quick and Full, for the class folders</li>
+                        <li><strong>Printable Handouts (added December 2026):</strong> Paper versions of each case&rsquo;s reading, argument sort and source cards, at Quick and Full. Choose cases and papers under <a href="#print-handouts">Print Handouts</a> on this page.</li>
                         <li><strong>Sourcing (added December 2026):</strong> Each case&rsquo;s Evidence Vault now ends with Find Your Sources: real outside sources, who made each one, and what each side should look for in it. Students record them on the paper Source Log.</li>
                         <li><strong>Later:</strong> More cases (Miranda v. Arizona, Gideon v. Wainwright), a fourth and harder reading level, and a teacher dashboard</li>
                     </ul>
@@ -773,6 +781,39 @@
                     <p>Prep materials use earlier precedent and the case record, not this Court’s vote. Case Journeys has a Prep/Debrief toggle. Review quizzes and Blooket that mention holdings are for after the debate.</p>
                 </div>
 
+                <!-- PRINT HANDOUTS -->
+                <div class="section-head" id="print-handouts">
+                    <h2>Print Handouts</h2>
+                    <p>Paper copies of each case, built from the same text students read on the site</p>
+                </div>
+
+                <form class="overview-section print-picker" id="print-picker" onsubmit="return false">
+                    <fieldset>
+                        <legend>Cases</legend>
+                        <div class="pp-row" id="pp-cases"></div>
+                        <p class="pp-links"><button type="button" class="pp-link" data-all="1">All</button> <button type="button" class="pp-link" data-all="0">None</button></p>
+                    </fieldset>
+                    <fieldset>
+                        <legend>Papers</legend>
+                        <div class="pp-row" id="pp-parts"></div>
+                    </fieldset>
+                    <fieldset>
+                        <legend>Reading Level</legend>
+                        <div class="pp-row">
+                            <label><input type="radio" name="pp-level" value="full" checked> Full</label>
+                            <label><input type="radio" name="pp-level" value="quick"> Quick</label>
+                        </div>
+                    </fieldset>
+                    <fieldset>
+                        <legend>Paper</legend>
+                        <div class="pp-row">
+                            <label><input type="checkbox" id="pp-flow" checked> Save paper: start Source Cards under the Steelman instead of on a new page</label>
+                        </div>
+                    </fieldset>
+                    <p><button type="button" class="btn btn-solid" id="pp-go">Open the Print Page</button> <span id="pp-note" role="status"></span></p>
+                    <p class="pp-links">The print page opens in a new tab with a Print button. Name and Period appear once per case, because each packet is stapled.</p>
+                </form>
+
                 <!-- RESOURCE FILES -->
                 <div class="section-head">
                     <h2>Project Files &amp; Handouts</h2>
@@ -857,7 +898,7 @@
     <footer>
         <div class="container">
             <p>SCOTUS Debate Project: A Student Resource for Understanding the Supreme Court</p>
-            <p class="site-version">v1.28.1</p>
+            <p class="site-version">v1.29.0</p>
         </div>
     </footer>
 
@@ -866,6 +907,26 @@
     <script src="js/case-prep-data.js"></script>
     <script src="js/case-prep.js"></script>
     <script src="js/legal-glossary.js"></script>
+    <script src="js/print-packets.js"></script>
+    <script>
+    (function () {
+        var cases = document.getElementById('pp-cases'), parts = document.getElementById('pp-parts');
+        if (!cases || !window.PRINT_PACKET_CASES) return;
+        function box(name, value, label) { return '<label><input type="checkbox" name="' + name + '" value="' + value + '" checked> ' + label + '</label>'; }
+        cases.innerHTML = PRINT_PACKET_CASES.map(function (c) { return box('pp-case', c[0], c[1]); }).join('');
+        parts.innerHTML = PRINT_PACKET_PARTS.map(function (p) { return box('pp-part', p[0], p[1]); }).join('');
+        function picked(name) { return Array.prototype.map.call(document.querySelectorAll('input[name="' + name + '"]:checked'), function (x) { return x.value; }); }
+        document.getElementById('print-picker').addEventListener('click', function (e) {
+            var all = e.target.getAttribute('data-all');
+            if (all !== null) Array.prototype.forEach.call(document.querySelectorAll('input[name="pp-case"]'), function (x) { x.checked = all === '1'; });
+            if (e.target.id !== 'pp-go') return;
+            var c = picked('pp-case'), p = picked('pp-part'), note = document.getElementById('pp-note');
+            if (!c.length || !p.length) { note.textContent = 'Check at least one case and one paper.'; return; }
+            note.textContent = '';
+            window.open('print.html?cases=' + c.join(',') + '&parts=' + p.join(',') + '&level=' + picked('pp-level')[0] + '&flow=' + (document.getElementById('pp-flow').checked ? 1 : 0), '_blank', 'noopener');
+        });
+    })();
+    </script>
     <script src="https://www.gstatic.com/firebasejs/10.12.0/firebase-app-compat.js"></script>
     <script src="https://www.gstatic.com/firebasejs/10.12.0/firebase-auth-compat.js"></script>
     <script src="https://www.gstatic.com/firebasejs/10.12.0/firebase-firestore-compat.js"></script>
