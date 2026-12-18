@@ -348,7 +348,7 @@ var evidenceSortData = {
                 source: 'https://www.oyez.org/cases/2020/20-255'
             },
             {
-                text: 'B.L. was a 14-year-old minor at the time of the incident.',
+                text: 'B.L. was a high school freshman at the time of the incident.',
                 respondentFeedback: 'Minors deserve understanding about emotional regulation. Teenagers vent\u2014it\'s part of growing up.',
                 petitionerFeedback: 'Minors require guidance about appropriate conduct. The school has a role in teaching responsibility.',
                 canBeBoth: true,

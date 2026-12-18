@@ -222,8 +222,8 @@ const caseData = {
                 type: "incident",
                 title: "Student Posts Snapchat Rant",
                 ruling: null,
-                standard: "B.L., a 14-year-old freshman, was upset about not making the varsity cheerleading squad. On a Saturday, from the Cocoa Hut convenience store, she posted two Snaps: one with middle fingers raised and the caption \"F*** school f*** softball f*** cheer f*** everything,\" and a second that mentioned another student who also did not make varsity. A screenshot reached school coaches, and B.L. was suspended from the junior varsity squad for a year.",
-                simplified: "A 14-year-old girl was upset she didn't make the varsity cheerleading team. That weekend, away from school, she posted an angry message on Snapchat with bad words about school and cheerleading. Someone showed it to the coaches, and she was kicked off the JV team for a whole year.",
+                standard: "B.L., a freshman, was upset about not making the varsity cheerleading squad. On a Saturday, from the Cocoa Hut convenience store, she posted two Snaps: one with middle fingers raised and the caption \"F*** school f*** softball f*** cheer f*** everything,\" and a second that mentioned another student who also did not make varsity. A screenshot reached school coaches, and B.L. was suspended from the junior varsity squad for a year.",
+                simplified: "A ninth-grade girl was upset she didn't make the varsity cheerleading team. That weekend, away from school, she posted an angry message on Snapchat with bad words about school and cheerleading. Someone showed it to the coaches, and she was kicked off the JV team for a whole year.",
                 reasoning: null
             },
             {

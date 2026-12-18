@@ -147,7 +147,7 @@ var CASE_PREP_DATA = {
             {
                 type: 'historical', typeLabel: 'Context',
                 title: 'The Boston outbreak',
-                excerpt: 'Boston: “From 1901 to 1903, there were 1596 cases of smallpox, with 270 deaths, in a city with a population of approximately 560,900.”',
+                excerpt: 'In the Boston outbreak that began in 1901, 1,596 people caught smallpox and 270 of them died.',
                 citation: 'Michael R. Albert, Kristen G. Ostheimer, and Joel G. Breman, “The Last Smallpox Epidemic in Boston and the Vaccination Controversy, 1901–1903,” New England Journal of Medicine 344, no. 5 (2001): 375–379.'
             }
         ]
@@ -272,7 +272,7 @@ var CASE_PREP_DATA = {
             {
                 type: 'precedent', typeLabel: 'Earlier case',
                 title: 'Stromberg v. California (1931)',
-                excerpt: 'The Supreme Court held that displaying a red flag as a political symbol was protected expression. Speech is not only spoken words.',
+                excerpt: 'The Supreme Court set aside the conviction of a 19-year-old camp worker who raised a red flag as a political symbol. Speech is not only spoken words.',
                 citation: 'Stromberg v. California, 283 U.S. 359 (1931).'
             },
             {
@@ -290,7 +290,7 @@ var CASE_PREP_DATA = {
             {
                 type: 'historical', typeLabel: 'Case fact',
                 title: 'Scale of the protest',
-                excerpt: 'Only a few of the district’s roughly 18,000 students wore armbands. Five students were suspended. Mary Beth wore hers through morning classes; in afternoon mathematics she was sent to the office and then home. John Tinker wore his the next day, December 17.',
+                excerpt: 'Only a few of the district’s roughly 18,000 students wore armbands. Five students were suspended. Mary Beth had no trouble until afternoon mathematics, where she was sent to the office and then home. John Tinker wore his the next day, December 17.',
                 citation: 'Tinker case record (Dec. 16–17, 1965); Mary Beth Tinker’s account in Education Week, “Living History” (2005).'
             },
             {
@@ -969,7 +969,7 @@ var CASE_PREP_DATA = {
                 'A campus-only rule would create a loophole: bully the team from Snapchat, then claim the school is powerless.'
             ],
             respondent: [
-                'B.L., a 14-year-old student speaking on her own time, off school property.',
+                'B.L., a ninth-grade student speaking on her own time, off school property.',
                 'She posted a short, frustrated Snap using profanity after not making varsity. It was Saturday. She did not threaten anyone.',
                 'Does the First Amendment allow a year-long team ban for off-campus venting that is rude but not a true disruption of class?',
                 'Tinker protects student speech unless it substantially disrupts school. Parents, not principals, police Saturday speech.',
@@ -1344,13 +1344,13 @@ var CASE_PREP_DATA = {
             {
                 type: 'historical', typeLabel: 'Case fact',
                 title: 'Pressure and playing time',
-                excerpt: 'Principal John Polm testified that a parent said a son felt compelled to join the prayers, even though he was an atheist, because he feared losing playing time. Kennedy denied requiring anyone to participate. Coaches decide who plays, so the district treats that report as evidence of pressure.',
-                citation: 'District correspondence and Polm testimony, Kennedy v. Bremerton Sch. Dist. record.'
+                excerpt: 'The trial court found that some players felt they had to join the prayers to stay connected with the team or to protect their playing time. Kennedy denied requiring anyone to participate. Coaches decide who plays, so the district treats that report as evidence of pressure.',
+                citation: 'District Court findings, as described in Kennedy v. Bremerton School District, 597 U.S. 507 (2022) (Sotomayor, J., dissenting).'
             },
             {
                 type: 'historical', typeLabel: 'Case fact',
                 title: 'October 16, 2015',
-                excerpt: 'After Kennedy announced he would pray at the October 16, 2015 homecoming game, spectators and media came onto the field. The district reported that in the rush, some band members and cheerleaders were knocked down. Bremerton players were singing the fight song at the time; people from the crowd and the opposing team reached Kennedy at midfield.',
+                excerpt: 'After Kennedy announced he would pray at the October 16, 2015 homecoming game, spectators and media came onto the field. In the rush, some student band members were knocked over. Bremerton players were singing the fight song at the time; people from the crowd and the opposing team reached Kennedy at midfield.',
                 citation: 'Kennedy v. Bremerton Sch. Dist., case record (Oct. 16, 2015 homecoming game).'
             },
             {
@@ -1438,7 +1438,7 @@ var CASE_PREP_DATA = {
                 'Preemption should require a true conflict, not just overlapping subject matter.'
             ],
             respondent: [
-                'Chy Lung v. Freeman (1875) treated immigration as a national foreign-affairs power.',
+                'Chy Lung v. Freeman (1876) treated immigration as a national foreign-affairs power.',
                 'Even a copy of federal law, if enforced by state officers with state penalties, is still state immigration policy.',
                 'Civil-rights groups warned of racial profiling of Latino residents who are U.S. citizens.',
                 'Foreign countries deal with the United States, not with 50 state immigration codes.'
@@ -1484,9 +1484,9 @@ var CASE_PREP_DATA = {
             },
             {
                 type: 'precedent', typeLabel: 'Earlier case',
-                title: 'Chy Lung v. Freeman (1875)',
-                excerpt: 'The Court struck down a California law that let a state commissioner decide which arriving passengers were “lewd” or “paupers.” Immigration and foreign relations, the Court said, belong to the national government.',
-                citation: 'Chy Lung v. Freeman, 92 U.S. 275 (1875).'
+                title: 'Chy Lung v. Freeman (1876)',
+                excerpt: 'The Court struck down a California law that demanded a bond before certain arriving passengers, including women labeled “lewd,” could leave their ship. Admitting foreigners and answering to foreign nations, the Court said, belong to the national government.',
+                citation: 'Chy Lung v. Freeman, 92 U.S. 275 (1876).'
             },
             {
                 type: 'government', typeLabel: 'Federal program',
