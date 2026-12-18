@@ -1350,7 +1350,7 @@ var CASE_PREP_DATA = {
             {
                 type: 'historical', typeLabel: 'Case fact',
                 title: 'October 16, 2015',
-                excerpt: 'After Kennedy announced he would pray at the October 16, 2015 homecoming game, spectators and media came onto the field. The district reported that in the rush, some band members and cheerleaders were knocked down. Bremerton players were singing the fight song at the time; people from the crowd and the opposing team reached Kennedy at midfield.',
+                excerpt: 'After Kennedy announced he would pray at the October 16, 2015 homecoming game, spectators and media came onto the field. In the rush, some student band members were knocked over. Bremerton players were singing the fight song at the time; people from the crowd and the opposing team reached Kennedy at midfield.',
                 citation: 'Kennedy v. Bremerton Sch. Dist., case record (Oct. 16, 2015 homecoming game).'
             },
             {
@@ -1438,7 +1438,7 @@ var CASE_PREP_DATA = {
                 'Preemption should require a true conflict, not just overlapping subject matter.'
             ],
             respondent: [
-                'Chy Lung v. Freeman (1875) treated immigration as a national foreign-affairs power.',
+                'Chy Lung v. Freeman (1876) treated immigration as a national foreign-affairs power.',
                 'Even a copy of federal law, if enforced by state officers with state penalties, is still state immigration policy.',
                 'Civil-rights groups warned of racial profiling of Latino residents who are U.S. citizens.',
                 'Foreign countries deal with the United States, not with 50 state immigration codes.'
@@ -1484,9 +1484,9 @@ var CASE_PREP_DATA = {
             },
             {
                 type: 'precedent', typeLabel: 'Earlier case',
-                title: 'Chy Lung v. Freeman (1875)',
+                title: 'Chy Lung v. Freeman (1876)',
                 excerpt: 'The Court struck down a California law that let a state commissioner decide which arriving passengers were “lewd” or “paupers.” Immigration and foreign relations, the Court said, belong to the national government.',
-                citation: 'Chy Lung v. Freeman, 92 U.S. 275 (1875).'
+                citation: 'Chy Lung v. Freeman, 92 U.S. 275 (1876).'
             },
             {
                 type: 'government', typeLabel: 'Federal program',
