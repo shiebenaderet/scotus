@@ -89,8 +89,17 @@
             '</span></button>';
     }
 
-    function lawStepsHtml(law, quick) {
-        var steps = (quick ? law.stepsQuick : law.steps) || [];
+    /* Every version shows the same numbered steps (the rule, what it means here, each side, your job),
+       so a class reading at three levels can all point to "step 3". Full's steps are its own paragraph,
+       split under the same labels; its "Your job" step is the Clear one. */
+    function fullSteps(law) {
+        if (!law.stepsFull || !law.stepsFull.length) return null;
+        var job = (law.steps || []).filter(function (s) { return /^Your job/.test(s.label); });
+        return law.stepsFull.concat(job);
+    }
+
+    function lawStepsHtml(law, quick, full) {
+        var steps = (full ? fullSteps(law) : quick ? law.stepsQuick : law.steps) || [];
         if (!steps.length) {
             return '<p class="law-plain">' + escapeHtml(law.plain) + '</p>';
         }
@@ -108,7 +117,7 @@
             ? ''
             : '<p class="law-box-more">Dotted words on this page are clickable. Full glossary: <a href="' + relPrefix() + 'resources.html#law-words">Legal Vocabulary</a>.</p>';
         var stdBody = '<p class="law-issue"><strong>The fight:</strong> ' + escapeHtml(law.issue) + '</p>' +
-            '<p class="law-plain">' + escapeHtml(law.plain) + '</p>';
+            lawStepsHtml(law, false, true);
         var simpBody = '<p class="law-issue"><strong>The fight:</strong> ' + escapeHtml(law.issueSimple || law.issue) + '</p>' +
             lawStepsHtml(law);
         var quickBody = law.stepsQuick

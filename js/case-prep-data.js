@@ -18,6 +18,12 @@ var CASE_PREP_DATA = {
             clause: 'nor shall any State deprive any person of life, liberty, or property, without due process of law',
             clauseCite: 'Fourteenth Amendment, Section 1',
             plain: 'The Fourteenth Amendment limits what a state may do to a person’s liberty. States also have the police power, the power to make laws for public health and safety. Jacobson says liberty includes refusing a medical procedure he believes could harm him, and that adults deserve the same medical exception children get. Massachusetts says stopping an epidemic is a core use of the police power, and that health boards, not juries, should weigh medical evidence for a whole city.',
+            stepsFull: [
+                { label: 'The rule:', text: 'The Fourteenth Amendment limits what a state may do to a person’s liberty. States also have the police power, the power to make laws for public health and safety.' },
+                { label: 'What it means here:', text: 'Massachusetts fined adults $5 for refusing a free smallpox vaccination during an outbreak.' },
+                { label: 'Jacobson says:', text: 'Liberty includes refusing a medical procedure he believes could harm him, and adults deserve the same medical exception children get.' },
+                { label: 'Massachusetts says:', text: 'Stopping an epidemic is a core use of the police power, and health boards, not juries, should weigh medical evidence for a whole city.' },
+            ],
             steps: [
                 { label: 'The rule:', text: 'A state may not take away a person’s liberty without due process of law.' },
                 { label: 'What it means here:', text: 'Massachusetts fined adults $5 for refusing a free smallpox vaccination during an outbreak.' },
@@ -168,6 +174,12 @@ var CASE_PREP_DATA = {
             clause: 'Congress shall make no law … abridging the freedom of speech.',
             clauseCite: 'First Amendment',
             plain: 'Public schools are the government, so the First Amendment applies. Tinker is about symbolic speech — a message sent by clothing, not yelling. The legal fight is whether schools need proof of real disruption (or a well-founded forecast of it) before they ban a silent political message, or whether they may act earlier to keep controversy out of the building.',
+            stepsFull: [
+                { label: 'The rule:', text: 'Public schools are the government, so the First Amendment applies.' },
+                { label: 'What it means here:', text: 'Tinker is about symbolic speech — a message sent by clothing, not yelling.' },
+                { label: 'The students say:', text: 'Schools need proof of real disruption, or a well-founded forecast of it, before they ban a silent political message.' },
+                { label: 'The school says:', text: 'Schools may act earlier to keep controversy out of the building.' },
+            ],
             steps: [
                 { label: 'The rule:', text: 'The First Amendment says the government may not cut off free speech.' },
                 { label: 'What it means here:', text: 'A public school is the government. An armband still counts as speech even if no one talks.' },
@@ -318,6 +330,12 @@ var CASE_PREP_DATA = {
             clause: 'The right of the people to be secure in their persons, houses, papers, and effects, against unreasonable searches and seizures, shall not be violated…',
             clauseCite: 'Fourth Amendment',
             plain: 'The Fourth Amendment bans unreasonable searches by government. A vice principal is government. On the street, police often need a warrant and probable cause. Schools argue they need a lower school-specific bar — reasonable suspicion — because they stand in loco parentis and must keep a crowded building safe. The student’s side argues a purse is still private “papers and effects,” so the usual warrant and probable-cause rules should apply.',
+            stepsFull: [
+                { label: 'The rule:', text: 'The Fourth Amendment bans unreasonable searches by government. On the street, police often need a warrant and probable cause.' },
+                { label: 'What it means here:', text: 'A vice principal is government, so the Amendment applies at school.' },
+                { label: 'The student says:', text: 'A purse is still private “papers and effects,” so the usual warrant and probable-cause rules should apply.' },
+                { label: 'The school says:', text: 'Schools need a lower school-specific bar — reasonable suspicion — because they stand in loco parentis and must keep a crowded building safe.' },
+            ],
             steps: [
                 { label: 'The rule:', text: 'The Fourth Amendment bans unreasonable government searches. A purse is private “papers and effects.”' },
                 { label: 'What it means here:', text: 'A vice principal is government, so the Amendment applies at school.' },
@@ -472,6 +490,12 @@ var CASE_PREP_DATA = {
             clause: 'No State shall … deny to any person within its jurisdiction the equal protection of the laws.',
             clauseCite: 'Fourteenth Amendment — Equal Protection Clause',
             plain: 'Kansas law allowed some cities, including Topeka, to run separate elementary schools for Black and white children. Topeka said the buildings and pay were comparable, so Plessy’s “separate but equal” idea still fits. The Brown families say public education is a government service, and splitting children by race is itself unequal — it stamps one group as inferior — even if the brick and mortar match. The legal issue is the meaning of equal protection, not whether the families “want better schools” in a generic sense.',
+            stepsFull: [
+                { label: 'The rule:', text: 'The Fourteenth Amendment says no state may deny any person equal protection of the laws.' },
+                { label: 'What it means here:', text: 'Kansas law allowed some cities, including Topeka, to run separate elementary schools for Black and white children.' },
+                { label: 'The families say:', text: 'Public education is a government service, and splitting children by race is itself unequal — it stamps one group as inferior — even if the brick and mortar match.' },
+                { label: 'The Board says:', text: 'The buildings and pay were comparable, so Plessy’s “separate but equal” idea still fits.' },
+            ],
             steps: [
                 { label: 'The rule:', text: 'The Fourteenth Amendment says no state may deny any person equal protection of the laws.' },
                 { label: 'What it means here:', text: 'Kansas let Topeka run separate elementary schools by race. Topeka said the buildings were comparable.' },
@@ -775,6 +799,12 @@ var CASE_PREP_DATA = {
             clause: 'The right of the people to be secure in their persons, houses, papers, and effects, against unreasonable searches and seizures, shall not be violated, and no Warrants shall issue, but upon probable cause…',
             clauseCite: 'Fourth Amendment',
             plain: 'The Fourth Amendment protects a person’s papers and effects, and police usually need a warrant to search them. There is an old exception: officers may search a person they have just arrested, and the things that person is carrying, to find weapons and to keep evidence from being destroyed. Police took Riley’s phone from his pocket during a lawful arrest and looked through it twice with no warrant. One side says a phone is nothing like a wallet or a cigarette pack: it holds a person’s whole private life, and once police have it in hand, they can wait for a judge. The other side says the rule has always covered whatever an arrested person carries, and phone evidence can be erased or locked while officers wait.',
+            stepsFull: [
+                { label: 'The rule:', text: 'The Fourth Amendment protects a person’s papers and effects, and police usually need a warrant to search them. There is an old exception: officers may search a person they have just arrested, and the things that person is carrying, to find weapons and to keep evidence from being destroyed.' },
+                { label: 'What it means here:', text: 'Police took Riley’s phone from his pocket during a lawful arrest and looked through it twice with no warrant.' },
+                { label: 'Riley says:', text: 'A phone is nothing like a wallet or a cigarette pack: it holds a person’s whole private life, and once police have it in hand, they can wait for a judge.' },
+                { label: 'California says:', text: 'The rule has always covered whatever an arrested person carries, and phone evidence can be erased or locked while officers wait.' },
+            ],
             steps: [
                 { label: 'The rule:', text: 'The Fourth Amendment protects papers and effects. Police usually need a warrant to search them. One exception: police may search a person they arrest and what that person is carrying.' },
                 { label: 'What it means here:', text: 'Police lawfully arrested Riley and took the phone from his pocket. They looked through it at the scene and again two hours later. They had no warrant.' },
@@ -925,6 +955,12 @@ var CASE_PREP_DATA = {
             clause: 'Congress shall make no law … abridging the freedom of speech.',
             clauseCite: 'First Amendment',
             plain: 'B.L.’s Snap was sent off campus, on a weekend, using her own phone. Schools are still government. Tinker allows schools to limit on-campus speech that substantially disrupts class. The legal fight is whether that disruption idea follows a student home — so a coach may discipline a weekend post about the team — or whether off-campus speech stays with parents and, if needed, ordinary civic limits, not the student-handbook.',
+            stepsFull: [
+                { label: 'The rule:', text: 'Schools are still government. Tinker allows schools to limit on-campus speech that substantially disrupts class.' },
+                { label: 'What it means here:', text: 'B.L.’s Snap was sent off campus, on a weekend, using her own phone.' },
+                { label: 'The school says:', text: 'That disruption idea follows a student home, so a coach may discipline a weekend post about the team.' },
+                { label: 'B.L. says:', text: 'Off-campus speech stays with parents and, if needed, ordinary civic limits, not the student handbook.' },
+            ],
             steps: [
                 { label: 'The rule:', text: 'The First Amendment protects speech. A public school is still government on the weekend.' },
                 { label: 'What it means here:', text: 'B.L. posted off campus, on her own phone. The school punished her for the team.' },
@@ -1075,6 +1111,12 @@ var CASE_PREP_DATA = {
             clause: 'Congress shall make no law … abridging the freedom of speech.',
             clauseCite: 'First Amendment',
             plain: 'Public schools are part of government, so the First Amendment applies. The parties fight about two things. First, was Frederick at school when he stood on a public sidewalk during a relay the principal had approved? Second, which rule decides the case? Frederick says a school must show that speech would substantially disrupt school. The school says it may stop student messages that promote illegal drug use at school events, because teaching students to avoid drugs is part of its job.',
+            stepsFull: [
+                { label: 'The rule:', text: 'Public schools are part of government, so the First Amendment applies.' },
+                { label: 'What it means here:', text: 'The parties fight about two things. First, was Frederick at school when he stood on a public sidewalk during a relay the principal had approved? Second, which rule decides the case?' },
+                { label: 'The school says:', text: 'It may stop student messages that promote illegal drug use at school events, because teaching students to avoid drugs is part of its job.' },
+                { label: 'Frederick says:', text: 'A school must show that speech would substantially disrupt school.' },
+            ],
             steps: [
                 { label: 'The rule:', text: 'The First Amendment says the government may not cut back free speech. A public school is part of the government.' },
                 { label: 'What it means here:', text: 'Frederick held up a banner across the street from school during a relay the principal had approved.' },
@@ -1224,6 +1266,12 @@ var CASE_PREP_DATA = {
             clause: 'Congress shall make no law respecting an establishment of religion, or prohibiting the free exercise thereof…',
             clauseCite: 'First Amendment — Free Exercise and Establishment Clauses',
             plain: 'Two religion clauses sit in the same sentence. Free Exercise protects Kennedy’s own prayer. Establishment limits the school from appearing to sponsor religion. Because he is a paid coach on the school field, right after a school game, the district says players will feel pressure to join if they want playing time. Kennedy says a quiet personal prayer is his speech, not a school sermon, and that punishing it targets religion.',
+            stepsFull: [
+                { label: 'The rule:', text: 'Two religion clauses sit in the same sentence of the First Amendment.' },
+                { label: 'What it means:', text: 'Free Exercise protects Kennedy’s own prayer. Establishment limits the school from appearing to sponsor religion.' },
+                { label: 'The coach says:', text: 'A quiet personal prayer is his speech, not a school sermon, and punishing it targets religion.' },
+                { label: 'The school says:', text: 'Because he is a paid coach on the school field, right after a school game, players will feel pressure to join if they want playing time.' },
+            ],
             steps: [
                 { label: 'The rule:', text: 'The First Amendment has two religion clauses in one sentence.' },
                 { label: 'What it means:', text: 'Free Exercise protects the coach’s own prayer. Establishment limits the school from backing a religion.' },
@@ -1378,6 +1426,12 @@ var CASE_PREP_DATA = {
             clause: 'This Constitution, and the Laws of the United States which shall be made in Pursuance thereof … shall be the supreme Law of the Land…',
             clauseCite: 'Article VI — Supremacy Clause',
             plain: 'Congress, not a state legislature, writes the national immigration system. Federalism still lets states police ordinary crime. S.B. 1070 tries to have Arizona officers enforce extra immigration checks and state crimes tied to status. The United States argues those pieces are preempted — they clash with, or get in the way of, the federal scheme. Arizona argues it is helping enforce the same federal rules and protecting residents the federal government has not. The issue is who gets to write the rules, not whether immigration is “good” or “bad.”',
+            stepsFull: [
+                { label: 'The rule:', text: 'Congress, not a state legislature, writes the national immigration system. Federalism still lets states police ordinary crime.' },
+                { label: 'What it means here:', text: 'S.B. 1070 tries to have Arizona officers enforce extra immigration checks and state crimes tied to status.' },
+                { label: 'The United States says:', text: 'Those pieces are preempted — they clash with, or get in the way of, the federal scheme.' },
+                { label: 'Arizona says:', text: 'It is helping enforce the same federal rules and protecting residents the federal government has not.' },
+            ],
             steps: [
                 { label: 'The rule:', text: 'The Supremacy Clause says valid federal law beats state law when the two conflict.' },
                 { label: 'What it means here:', text: 'Congress makes the rules about who may come and stay in the country. States still run their own police.' },
@@ -1535,6 +1589,12 @@ CASE_PREP_DATA['fishing-rights'] = {
         clause: 'The right of taking fish, at all usual and accustomed grounds and stations, is further secured to said Indians in common with all citizens of the Territory …',
         clauseCite: 'Treaty of Medicine Creek (1854), Article 3; treaties are “the supreme Law of the Land” under Article VI',
         plain: 'Tribes are sovereign nations, and these treaties were agreements between governments. Under Article VI, treaties made by the United States outrank state law. Both sides agree the tribes kept a right to fish at their usual places. The fight is over what “in common with all citizens” means: the same chance every newcomer has, or a share of the fish that the State must protect when it writes its rules.',
+        stepsFull: [
+            { label: 'The rule:', text: 'Tribes are sovereign nations, and these treaties were agreements between governments. Under Article VI, treaties made by the United States outrank state law.' },
+            { label: 'The treaty words:', text: 'Both sides agree the tribes kept a right to fish at their usual places. The fight is over what “in common with all citizens” means.' },
+            { label: 'The State says:', text: 'The words mean the same chance every newcomer has.' },
+            { label: 'The tribes say:', text: 'The words mean a share of the fish that the State must protect when it writes its rules.' },
+        ],
         steps: [
             { label: 'The rule:', text: 'Under Article VI, a treaty made by the United States is the supreme law of the land. States must follow it.' },
             { label: 'The treaty words:', text: 'The tribes kept the right to fish at their usual places “in common with all citizens.”' },
