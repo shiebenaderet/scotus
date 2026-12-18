@@ -389,7 +389,15 @@
         today.appendChild(box);
     }
 
-    function replaceSources(data) {
+    /* A source card's text: the Full card, and its Quick wording when js/quick-sources.js has one.
+       Clear shows the Full card. */
+    function excerptHtml(id, i, src) {
+        var q = window.QUICK_SOURCES && window.QUICK_SOURCES[id] && window.QUICK_SOURCES[id][i];
+        var full = escapeHtml(src.excerpt);
+        return q ? levelPair(full, full, escapeHtml(q)) : full;
+    }
+
+    function replaceSources(data, id) {
         var grid = document.querySelector('#evidence-vault .source-cards-grid');
         var header = document.getElementById('vault-sources-header');
         if (!grid || !data.sources) return;
@@ -412,7 +420,7 @@
                             '<span class="source-type-tag ' + src.type + '">' + escapeHtml(src.typeLabel) + '</span>' +
                         '</div>' +
                         '<h4>' + escapeHtml(src.title) + '</h4>' +
-                        '<div class="source-excerpt">' + escapeHtml(src.excerpt) + '</div>' +
+                        '<div class="source-excerpt">' + excerptHtml(id, i, src) + '</div>' +
                         '<button type="button" class="flip-btn" aria-expanded="false">Flip: who can use this?</button>' +
                     '</div>' +
                     '<div class="source-back">' +
@@ -471,7 +479,7 @@
         injectWeighing(found.id, found.data);
         injectSpeakTab(found.id, found.data);
         injectPair(found.data);
-        replaceSources(found.data);
+        replaceSources(found.data, found.id);
         injectDebatePrepTab();
         document.querySelectorAll('.case-tab[data-tab="today"]').forEach(function (tab) {
             if (tab.textContent.indexOf('after') === -1) {
