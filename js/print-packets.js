@@ -78,8 +78,9 @@
     }
 
     if (o.parts.cards) {
-      var cards = prep.sources.map(function (s) {
-        return '<div class="card"><span class="k">' + esc(s.typeLabel) + '</span><br><b class="t">' + esc(s.title) + '</b><p>' + esc(s.excerpt) +
+      var qs = (quick && typeof QUICK_SOURCES !== 'undefined' && QUICK_SOURCES[slug]) || null;
+      var cards = prep.sources.map(function (s, i) {
+        return '<div class="card"><span class="k">' + esc(s.typeLabel) + '</span><br><b class="t">' + esc(s.title) + '</b><p>' + esc(qs && qs[i] ? qs[i] : s.excerpt) +
           '</p><p class="ci">Cite it as: ' + esc(s.citation) + '</p></div>';
       }).join('');
       html += '<div class="part sec2' + (first ? ' top' : (o.flow && o.parts.sort ? ' flow' : '')) + '">' + head() + '<h1 class="sec">Source Cards: ' + esc(title) + '</h1>' +
