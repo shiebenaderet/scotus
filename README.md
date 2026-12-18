@@ -6,7 +6,7 @@ An interactive site to help 8th-grade students prepare for Supreme Court mock-tr
 
 ## How students should use it
 
-1. **Background** — Facts, people, Know the law (the clause in plain English), the case question, and two competing tests (the rule each side wants). Tap a dotted word for a short definition, or use Prepare → Law words.
+1. **Background** — Facts, people, Know the law (the clause in plain English), the case question, and two competing tests (the rule each side wants). Tap a dotted word for a short definition, or use Prepare → Legal Vocabulary.
 2. **Sort & weigh** — Choose which side you would use for each argument (including Both). There is no score. Then rank and steelman.
 3. **Evidence Vault** — Flip primary excerpts. Decide how each side could use them.
 4. **Speak** — The only 60-second oral theory and hot-bench practice. Argue as if this Court has not decided yet.
@@ -34,7 +34,7 @@ The unit driving question (rights vs. community safety) fits Jacobson most direc
 
 ## Features
 
-- Know the law: a clause-and-issue box on every case, tap-to-open term tips that stay on screen, and a Law words glossary. All of it follows the reading version and does not reveal holdings.
+- Know the law: a clause-and-issue box on every case, tap-to-open term tips that stay on screen, and a Legal Vocabulary glossary. All of it follows the reading version and does not reveal holdings.
 - Reading panel (one Reading button on every page): Quick, Clear, and Full versions of each reading (same argument, shorter sentences), plus Listen, text size, line spacing, font, contrast, and motion. The Quick, Clear, and Full buttons in the case bar are a shortcut. Choices are saved in the browser and follow the student.
 - Case Journeys: Prep mode hides the Supreme Court vote; Debrief mode shows it.
 - Compare (debrief): paired cases so students apply tests across facts.
@@ -46,7 +46,7 @@ The website case pages and Evidence Vault are the fact-checked source of truth. 
 
 ## Version
 
-Current version: v1.27.0
+Current version: v1.27.1
 
 ## License
 

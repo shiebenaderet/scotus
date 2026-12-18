@@ -106,7 +106,7 @@
         var chips = (law.terms || []).map(termChipHtml).join('');
         var more = opts.compact
             ? ''
-            : '<p class="law-box-more">Dotted words on this page are clickable. Full glossary: <a href="' + relPrefix() + 'resources.html#law-words">Law words</a>.</p>';
+            : '<p class="law-box-more">Dotted words on this page are clickable. Full glossary: <a href="' + relPrefix() + 'resources.html#law-words">Legal Vocabulary</a>.</p>';
         var stdBody = '<p class="law-issue"><strong>The fight:</strong> ' + escapeHtml(law.issue) + '</p>' +
             '<p class="law-plain">' + escapeHtml(law.plain) + '</p>';
         var simpBody = '<p class="law-issue"><strong>The fight:</strong> ' + escapeHtml(law.issueSimple || law.issue) + '</p>' +
@@ -237,7 +237,7 @@
                     h.textContent = 'Words you will need';
                 });
                 inner.querySelectorAll('.section-subtitle').forEach(function (p) {
-                    p.textContent = 'Click a dotted word on this tab for a short definition, or open Law words in the Prepare menu.';
+                    p.textContent = 'Click a dotted word on this tab for a short definition, or open Legal Vocabulary in the Prepare menu.';
                 });
                 bg.appendChild(inner);
             }
