@@ -58,3 +58,54 @@ U "about 2 percent" before the order (A6, S8): not in the first 100k characters;
 U "extraordinary machinations" (S9): not in the first 100k characters; cites the Ninth Circuit
 U Boldt's phrase "sharing equally the opportunity to take fish" (reading, S3)
 U Billy Frank Jr. arrested more than 50 times, first in Dec 1945 at 14; about 60 arrests on the Puyallup in Sept 1970; suit nine days later
+
+# Pass two (Dec 17 2026, evening): the U lines above, re-checked
+
+Each line names the source opened. KEPT = confirmed, site unchanged. CHANGED = site reworded to what the source says. OPEN = still not confirmed.
+
+## Tinker
+- CHANGED "wore hers through morning classes": Education Week (Mark Walsh, May 3 2005) says she had no problems until math class in the early afternoon. Site now says that.
+- CHANGED Iowa attendance law and Iowa citizenship law: not in the opinion or any source opened. Both sentences now make the argument without citing a law.
+- CHANGED Stromberg: the opinion (283 U.S. 359) set aside a 19-year-old camp worker's conviction for raising a red flag; the clause was void for vagueness. Site no longer says the Court "ruled symbolic expression is protected speech."
+- KEPT 184,000 troops: GlobalSecurity table gives 184,300 on 31 December 1965.
+- CHANGED "since 1925": Tinker cites Barnette, Meyer and Pierce, not Gitlow. Now "in earlier cases."
+
+## T.L.O.
+- KEPT smoking allowed in designated areas; possession of cigarettes broke no rule (dissent).
+- KEPT 55% (1975), 66% (1981), 51% marijuana in 1979 as the peak: Monitoring the Future 2018 overview.
+
+## Mahanoy
+- CHANGED "14-year-old": no source opened gives her age (Supreme Court: "end of her freshman year"). Now "ninth grade" / "freshman" in eight places.
+- KEPT 2017 and Saturday: Education Week (Walsh, Apr 12 2021); Third Circuit ("one Saturday").
+- KEPT the team rules as quoted: Third Circuit opinion.
+- KEPT Vernonia as a school-side precedent: the Third Circuit discusses it (the Supreme Court does not cite it).
+- KEPT Doninger wording: Education Week, June 2008.
+
+## Morse
+- KEPT all: age 18 (concurrence fn 3); snow in the driveway, the Bill of Rights question, no permission slips and students who left, cheerleaders in uniform, the "healthy, drug-free life style" mission quote, no claim of classroom disruption, Frederick's group not part of the disorder: Ninth Circuit, 439 F.3d 1114.
+
+## Kennedy
+- KEPT Facing the Giants: National Catholic Register, Oct 10 2024.
+- CHANGED Principal Polm / a parent / an atheist son: not found in the Supreme Court opinions, the Ninth Circuit opinion, or the community members' brief. Site now gives the trial court's finding that some players felt they had to join to stay connected with the team or protect playing time (dissent), in the case page, the source card and the teacher page.
+- CHANGED "school building, athletic facility, or press box": the Ninth Circuit confirms only "a private location within the school building." The rest of the list is cut.
+
+## Jacobson
+- KEPT Allgeyer quotation (165 U.S. 578); Gibbons passage (in Marshall's opinion; exact words confirmed in the Jacobson opinion's own passage); Viemeister as a New York Court of Appeals school-vaccination case; born in Sweden 1856, came as a boy (1869): New England Historical Society.
+- KEPT Camden: FDA, "The Road to the Biotech Revolution," sentence confirmed word for word. Biologics Control Act signed July 1 1902.
+- CHANGED the Boston numbers were printed as a quotation from the New England Journal of Medicine, which could not be opened (abstract only). 1,596 cases and 270 deaths are confirmed by the New England Historical Society; now a plain sentence without quotation marks or the population figure.
+- OPEN Viemeister's year (1904) was not separately confirmed.
+
+## Arizona
+- CHANGED ICE "about 20,000 employees": not confirmed anywhere; cut.
+- CHANGED border "372 miles": sources give 370 to 378; now "about 370 miles."
+- CHANGED "Pew estimated 400,000 in 2010": Pew page opened says about 500,000 in 2008; "estimated 400,000" is in Justice Scalia's opinion and "almost six percent" in the majority. Pew's name removed, numbers kept.
+- KEPT about 30% Hispanic: Pew, Apr 29 2010.
+- CHANGED "Mexico formally protested": Mexico filed a brief asking a federal court to strike the law down (Jurist, June 2010). Site now says that.
+- CHANGED FAIR "$2.6 billion a year" for education, medical and jail costs: Fox News report of the FAIR study gives $2.7 billion in 2009 for education, health care and law enforcement.
+- CHANGED Chy Lung card: the law required a bond before certain passengers, including women labeled "lewd," could land; "state commissioner" and "paupers" were not confirmed and are gone.
+
+## Fishing Rights
+- KEPT Winans wording; about 2% in 1974 (fn 22); "extraordinary machinations"; Boldt's "sharing equally the opportunity to take fish" (opinion text, WSU copy); Billy Frank Jr. (first arrest Dec 1945 at 14, more than 50 arrests); about 60 arrests Sept 9 1970 and the suit nine days later (HistoryLink 21084).
+- CHANGED Puyallup (1968): the Court's words are "in the interest of conservation," "appropriate standards," and "does not discriminate against the Indians." "Reasonable and necessary" was the state court's standard.
+
+Not covered by either pass: quiz items, timelines and flip cards on each page, and the Resources page's "4,000 / 70" numbers.
