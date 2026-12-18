@@ -78,9 +78,20 @@
         <!-- Driving question: navy band -->
         <section class="hero on-navy" aria-labelledby="dq">
             <svg class="hero-deco" viewBox="0 0 360 260" aria-hidden="true" focusable="false">
-                <line class="ln" x1="0" y1="130" x2="360" y2="130"/>
-                <rect class="sq" x="20" y="60" width="140" height="140"/>
-                <path class="di" d="M270 30 352 130 270 230 188 130z"/>
+                <line class="ln" x1="180" y1="62" x2="180" y2="238"/>
+                <line class="ln" x1="128" y1="238" x2="232" y2="238"/>
+                <g class="beam">
+                    <line class="ln" x1="56" y1="62" x2="304" y2="62"/>
+                    <g class="pan pan-l">
+                        <line class="ln" x1="56" y1="62" x2="56" y2="102"/>
+                        <rect class="sq" x="18" y="102" width="76" height="76"/>
+                    </g>
+                    <g class="pan pan-r">
+                        <line class="ln" x1="304" y1="62" x2="304" y2="98"/>
+                        <path class="di" d="M304 98 350 144 304 190 258 144z"/>
+                    </g>
+                </g>
+                <circle class="pv" cx="180" cy="62" r="5"/>
             </svg>
             <div class="wrap">
                 <div class="hero-inner">
@@ -360,21 +371,21 @@
                     <div class="version-grid">
                         <label class="version">
                             <input type="radio" name="home-version" value="quick" data-pref="version">
-                            <span class="version-name">Quick</span>
+                            <span class="version-name"><span class="lvl-dots" aria-hidden="true"><i class="on"></i><i></i><i></i></span>Quick</span>
                             <span class="version-blurb">Short sentences. Key words explained.</span>
                             <svg class="version-lines" viewBox="0 0 120 34" aria-hidden="true" focusable="false" fill="currentColor"><rect y="4" width="84" height="5"/><rect y="18" width="56" height="5"/></svg>
                             <span class="version-chosen">Selected</span>
                         </label>
                         <label class="version">
                             <input type="radio" name="home-version" value="clear" data-pref="version">
-                            <span class="version-name">Clear</span>
+                            <span class="version-name"><span class="lvl-dots" aria-hidden="true"><i class="on"></i><i class="on"></i><i></i></span>Clear</span>
                             <span class="version-blurb">Plain words, a little more detail.</span>
                             <svg class="version-lines" viewBox="0 0 120 34" aria-hidden="true" focusable="false" fill="currentColor"><rect y="1" width="110" height="5"/><rect y="13" width="104" height="5"/><rect y="25" width="70" height="5"/></svg>
                             <span class="version-chosen">Selected</span>
                         </label>
                         <label class="version">
                             <input type="radio" name="home-version" value="full" data-pref="version">
-                            <span class="version-name">Full</span>
+                            <span class="version-name"><span class="lvl-dots" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i></span>Full</span>
                             <span class="version-blurb">The grade-level reading.</span>
                             <svg class="version-lines" viewBox="0 0 120 34" aria-hidden="true" focusable="false" fill="currentColor"><rect y="0" width="120" height="4"/><rect y="7.5" width="116" height="4"/><rect y="15" width="120" height="4"/><rect y="22.5" width="112" height="4"/><rect y="30" width="78" height="4"/></svg>
                             <span class="version-chosen">Selected</span>
@@ -389,7 +400,7 @@
         <div class="container">
             <p>&copy; 2026 SCOTUS Debate Project | Educational Resource</p>
             <p><a href="resources.html">Additional Resources →</a></p>
-            <p class="site-version">v1.32.0</p>
+            <p class="site-version">v1.33.0</p>
         </div>
     </footer>
     <script src="js/site-chrome.js"></script>
