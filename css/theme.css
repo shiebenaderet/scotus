@@ -511,7 +511,17 @@ html.is-listening .save-status { bottom: 88px; }
 .hero-deco { position: absolute; right: var(--s-5); top: 50%; transform: translateY(-50%); width: 360px; height: 260px; pointer-events: none; display: none; }
 .hero-deco .sq { fill: none; stroke: var(--on-navy); stroke-width: 3; opacity: .38; }
 .hero-deco .di { fill: none; stroke: var(--res-on-navy); stroke-width: 3; opacity: .6; }
-.hero-deco .ln { stroke: var(--on-navy-line); stroke-width: 1.5; opacity: .6; }
+.hero-deco .ln { stroke: var(--on-navy-line); stroke-width: 2; opacity: .6; }
+/* The scale: rights (the square) and the community (the diamond) trade places, slowly. The pans counter-turn so they hang straight. */
+.hero-deco .pv { fill: var(--on-navy-line); opacity: .8; }
+.hero-deco .beam, .hero-deco .pan { transform-box: view-box; }
+.hero-deco .beam { transform-origin: 180px 62px; animation: scale-tip 9s ease-in-out infinite alternate; }
+.hero-deco .pan-l { transform-origin: 56px 62px; animation: scale-hang 9s ease-in-out infinite alternate; }
+.hero-deco .pan-r { transform-origin: 304px 62px; animation: scale-hang 9s ease-in-out infinite alternate; }
+@keyframes scale-tip { from { transform: rotate(-6deg); } to { transform: rotate(6deg); } }
+@keyframes scale-hang { from { transform: rotate(6deg); } to { transform: rotate(-6deg); } }
+@media (prefers-reduced-motion: reduce) { .hero-deco .beam, .hero-deco .pan { animation: none; } }
+.version-name .lvl-dots { font-size: 0.55em; vertical-align: 0.25em; margin-right: 0.6em; }
 @media (min-width: 1100px) { .hero-deco { display: block; } }
 .hero .learn-more-btn .arrow { font-size: 0.8em; }
 .hero-more { max-width: 46rem; margin-top: var(--s-5); }
