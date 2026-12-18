@@ -251,6 +251,64 @@
         "The legal duty of the United States to protect tribal lands, resources and treaty rights.",
       simple:
         "The duty of the United States to protect tribal rights and lands."
+    },
+    {
+      term: "federal",
+      meaning:
+        "Having to do with the national government of the United States, as opposed to the government of one state. Federal law applies in every state.",
+      simple:
+        "About the national (U.S.) government, not one state’s government."
+    },
+    {
+      term: "enforce",
+      forms: ["enforces", "enforced", "enforcing", "enforcement"],
+      meaning:
+        "To make sure a law is obeyed, for example by stopping, fining or arresting people who break it.",
+      simple:
+        "To make people follow a law."
+    },
+    {
+      term: "immigration",
+      meaning:
+        "People coming into a country to live there. Immigration law is the set of rules about who may enter the United States, who may stay, and who must leave.",
+      simple:
+        "People coming into a country to live there, and the rules about who may come and stay."
+    },
+    {
+      term: "endorse",
+      forms: ["endorses", "endorsed", "endorsing", "endorsement"],
+      meaning:
+        "To show public support or approval for something. In Kennedy, the school worried that a coach praying on the field would look like the school itself approving of a religion.",
+      simple:
+        "To show you support something. The school worried the prayer looked like the school supporting a religion."
+    },
+    {
+      term: "liberty",
+      meaning:
+        "Freedom to make choices about your own life and body without the government stopping you. The Fourteenth Amendment says no state may take away a person’s liberty without due process of law.",
+      simple:
+        "Freedom to make choices about your own life and body."
+    },
+    {
+      term: "clause",
+      meaning:
+        "One part of the Constitution, or of an amendment, that sets out a single rule. Lawyers name the clause their argument rests on, such as the Equal Protection Clause.",
+      simple:
+        "One part of the Constitution that gives one rule."
+    },
+    {
+      term: "commonwealth",
+      meaning:
+        "The word Massachusetts uses for itself in place of “state.” In a case name, “Commonwealth of Massachusetts” means the state government.",
+      simple:
+        "The word Massachusetts uses for “state.” Here it means the state government."
+    },
+    {
+      term: "vulgar",
+      meaning:
+        "Rude or crude, especially using swear words or rude gestures.",
+      simple:
+        "Rude. Using swear words."
     }
   ];
 
@@ -288,7 +346,10 @@
   function wrapFirstInTextNode(node, t) {
     var text = node.nodeValue;
     if (!text) return false;
-    var re = new RegExp("\\b" + t.term.replace(/[.*+?^${}()|[\]\\]/g, "\\$&").replace(/ /g, "\\s+") + "\\b", "i");
+    var esc = function (w) { return w.replace(/[.*+?^${}()|[\]\\]/g, "\\$&").replace(/ /g, "\\s+"); };
+    /* A term may list other forms of the word (endorse: endorsing, endorsement). Longest first, so the whole word is wrapped. */
+    var alts = [t.term].concat(t.forms || []).sort(function (a, b) { return b.length - a.length; }).map(esc);
+    var re = new RegExp("\\b(?:" + alts.join("|") + ")\\b", "i");
     var m = text.match(re);
     if (!m) return false;
     var idx = m.index;
