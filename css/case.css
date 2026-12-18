@@ -2708,3 +2708,14 @@ a:hover {
     display: none !important;
 }
 
+
+/* Find Your Sources (js/case-sources.js): outside sources with a "look for" line for each side */
+.find-sources { margin-top: var(--s-6, 2rem); }
+.source-questions { margin: 0.5rem 0 0 1.25rem; padding: 0; font-weight: 700; }
+.source-questions li { margin: 0.2rem 0; }
+.find-sources-list { list-style: none; margin: 1rem 0 0; padding: 0; display: grid; gap: 1rem; }
+.find-source { border: 2px solid var(--navy, #1B2D45); border-radius: var(--r-1, 4px); padding: 1rem 1.25rem; background: var(--paper, #fff); }
+.find-source-title { font-weight: 700; font-size: 1.1em; }
+.find-source-maker, .find-source-look { margin: 0.4rem 0 0; }
+.find-source-tags { margin: 0.5rem 0 0; display: flex; flex-wrap: wrap; gap: 0.5rem; }
+.find-source-tag { border: 1.5px solid var(--navy, #1B2D45); border-radius: var(--r-1, 4px); padding: 0.1rem 0.5rem; font-size: 0.9em; font-weight: 700; }
