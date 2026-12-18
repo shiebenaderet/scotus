@@ -46,7 +46,7 @@ The website case pages and Evidence Vault are the fact-checked source of truth. 
 
 ## Version
 
-Current version: v1.28.1
+Current version: v1.29.0
 
 ## License
 

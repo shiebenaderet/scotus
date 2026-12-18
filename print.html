@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex">
+    <title>Print Case Packets - Supreme Court Cases</title>
+    <link rel="stylesheet" href="fonts/atkinson.css">
+    <link rel="stylesheet" href="css/print-packet.css">
+    <style>
+        /* The packet itself is styled by css/print-packet.css. These rules are only the screen preview and the print controls. */
+        .tools{font-size:11pt;border:1.5pt solid #000;padding:.12in .16in;margin:0 0 .25in;display:flex;flex-wrap:wrap;gap:.14in;align-items:center;}
+        .tools button,.bar button{font:inherit;font-weight:700;border:1.5pt solid #000;background:#000;color:#fff;padding:.05in .14in;cursor:pointer;}
+        .tools button:disabled{opacity:.5;cursor:default;}
+        .bar button{background:#fff;color:#000;font-weight:600;font-size:10pt;margin-left:.1in;}
+        .tools a{color:#000;}
+        .tools .tip{flex-basis:100%;font-size:10pt;}
+        .bar{border-top:3pt solid #000;padding:.06in 0;margin:.35in 0 .15in;font-size:11pt;}
+        section.case .part.sec2.top{break-before:auto;}
+        @media screen{body{max-width:7.4in;margin:.4in auto;padding:0 .2in;} .part.sec2{margin-top:.5in;}}
+        @media print{.noprint{display:none !important;} section.case{break-before:page;} section.case:first-of-type{break-before:auto;} section.case.skip{display:none;} section.case.skip + section.case{break-before:auto;}}
+    </style>
+</head>
+<body>
+    <div class="tools noprint">
+        <button type="button" id="print-all" disabled>Print</button>
+        <span id="print-status">Loading the cases…</span>
+        <a href="teacher.html#print-handouts">Change the choices</a>
+        <span class="tip">Each case starts on a new page. For two-sided copies, use “Print This Case Only” so two cases never share a sheet. In the print window, turn off headers and footers.</span>
+    </div>
+    <div id="packets"></div>
+    <script src="js/case-prep-data.js"></script>
+    <script src="js/quick-arguments.js"></script>
+    <script src="js/print-packets.js"></script>
+</body>
+</html>

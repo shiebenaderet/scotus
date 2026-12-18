@@ -1011,7 +1011,7 @@ var CASE_PREP_DATA = {
             {
                 type: 'historical', typeLabel: 'The speech',
                 title: 'The Snapchat posts',
-                excerpt: 'On Saturday at the Cocoa Hut convenience store, B.L. posted two Snaps to about 250 friends. The first showed her and a friend with middle fingers raised and the caption “Fuck school fuck softball fuck cheer fuck everything.” The second mentioned another student who also did not make varsity. Neither post threatened violence.',
+                excerpt: 'On Saturday at the Cocoa Hut convenience store, B.L. posted two Snaps to about 250 friends. The first showed her and a friend with middle fingers raised and the caption “F*** school f*** softball f*** cheer f*** everything.” The second mentioned another student who also did not make varsity. Neither post threatened violence.',
                 citation: 'Mahanoy Area Sch. Dist. v. B.L., case record (May 2017 posts).'
             },
             {
