@@ -82,9 +82,9 @@
         '<legend id="rp-ver-l">Version</legend>' +
         '<p class="rp-one" id="rp-one" hidden>This page has one version. Your choice still applies on case pages.</p>' +
         '<div class="opts opts-col" id="rp-ver-opts">' +
-          '<label class="opt opt-ver"><input type="radio" name="p-version" value="quick" data-pref="version"><span class="opt-name">Quick</span><span class="opt-blurb">Short sentences. Key words explained.</span></label>' +
-          '<label class="opt opt-ver"><input type="radio" name="p-version" value="clear" data-pref="version"><span class="opt-name">Clear</span><span class="opt-blurb">Plain words, a little more detail.</span></label>' +
-          '<label class="opt opt-ver"><input type="radio" name="p-version" value="full" data-pref="version"><span class="opt-name">Full</span><span class="opt-blurb">The grade-level reading.</span></label>' +
+          '<label class="opt opt-ver"><input type="radio" name="p-version" value="quick" data-pref="version"><span class="opt-name"><span class="lvl-dots" aria-hidden="true"><i class="on"></i><i></i><i></i></span>Quick</span><span class="opt-blurb">Short sentences. Key words explained.</span></label>' +
+          '<label class="opt opt-ver"><input type="radio" name="p-version" value="clear" data-pref="version"><span class="opt-name"><span class="lvl-dots" aria-hidden="true"><i class="on"></i><i class="on"></i><i></i></span>Clear</span><span class="opt-blurb">Plain words, a little more detail.</span></label>' +
+          '<label class="opt opt-ver"><input type="radio" name="p-version" value="full" data-pref="version"><span class="opt-name"><span class="lvl-dots" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i></span>Full</span><span class="opt-blurb">The grade-level reading.</span></label>' +
         '</div>' +
       '</fieldset>' +
       '<section class="rp-set" aria-labelledby="rp-listen-l">' +
@@ -256,7 +256,7 @@
         else host.insertBefore(cue, host.firstChild);
       }
       var shown = shownLevelIn(host);
-      var text = '<span class="cue-name">' + NAME[TO_VERSION[shown]] + ' reading</span>';
+      var text = '<span class="cue-name">' + (window.levelDots ? window.levelDots(shown) : '') + NAME[TO_VERSION[shown]] + ' reading</span>';
       if (shown !== chosen) {
         text += '<span>This part has no ' + NAME[TO_VERSION[chosen]] + ' version yet.</span>';
       }

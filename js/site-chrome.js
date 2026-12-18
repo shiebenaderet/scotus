@@ -1,6 +1,6 @@
 // Shared header, footer, save status, and keyboard behavior for every page.
 (function () {
-    var VERSION = 'v1.29.0';
+    var VERSION = 'v1.30.0';
     var READING_KEY = 'scotus-reading-level';
 
     function initDropdowns() {
@@ -283,6 +283,15 @@
        exists, so a page that has not been rebuilt yet still shows real text. */
     var LEVELS = ['quick', 'simplified', 'standard'];
     var LEVEL_LABEL = { quick: 'Quick', simplified: 'Clear', standard: 'Full' };
+    /* One, two or three filled dots beside each name (teacher, Dec 17 2026): the names alone did not tell
+       students which version is shorter. Dots show how much text, not how good. Read aloud by the name only. */
+    var LEVEL_DOTS = { quick: 1, simplified: 2, standard: 3 };
+    function levelDots(level) {
+        var n = LEVEL_DOTS[level] || 0, h = '<span class="lvl-dots" aria-hidden="true">';
+        for (var i = 1; i <= 3; i++) h += '<i' + (i <= n ? ' class="on"' : '') + '></i>';
+        return h + '</span>';
+    }
+    window.levelDots = levelDots;
     var FALLBACK = { quick: ['quick', 'simplified', 'standard'],
                      simplified: ['simplified', 'standard'],
                      standard: ['standard'] };
@@ -326,7 +335,7 @@
             quick.classList.remove('active');
             [quick, simp, std].forEach(function (btn) {
                 wrap.appendChild(btn);
-                btn.textContent = LEVEL_LABEL[btn.getAttribute('data-level')];
+                btn.innerHTML = levelDots(btn.getAttribute('data-level')) + LEVEL_LABEL[btn.getAttribute('data-level')];
             });
         });
     }

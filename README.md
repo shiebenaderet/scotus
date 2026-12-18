@@ -9,11 +9,11 @@ An interactive site to help 8th-grade students prepare for Supreme Court mock-tr
 1. **Background** — Facts, people, Know the law (the clause in plain English), the case question, and two competing tests (the rule each side wants). Tap a dotted word for a short definition, or use Prepare → Legal Vocabulary.
 2. **Sort & weigh** — Choose which side you would use for each argument (including Both). There is no score. Then rank and steelman.
 3. **Evidence Vault** — Flip primary excerpts. Decide how each side could use them.
-4. **Speak** — The only 60-second oral theory and hot-bench practice. Argue as if this Court has not decided yet.
+4. **Speak** — The only 60-second oral theory and hot-bench practice. Argue what the rule should be.
 5. **Debate Prep** — The written speech: opening, arguments, sources, rebuttals, closing. It recaps Speak; it does not ask for a second theory.
 6. **Classroom debate, then debrief** — Journeys Debrief mode, Compare (debrief), and Review quizzes that mention holdings.
 
-Hide this case’s holding, vote, and opinion quotes until debrief. Earlier precedent and the case record are fair game.
+The prep pages leave this case’s ruling out, but it is not a secret: students may learn it from their sources. They argue what the rule should be. Earlier precedent and the case record are the evidence.
 
 **Petitioner / respondent** are legal roles, not “student vs. school.” In *T.L.O.* the State is petitioner. In *Mahanoy* the school is petitioner.
 
@@ -46,7 +46,7 @@ The website case pages and Evidence Vault are the fact-checked source of truth. 
 
 ## Version
 
-Current version: v1.29.0
+Current version: v1.30.0
 
 ## License
 

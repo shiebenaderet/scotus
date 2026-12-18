@@ -1276,3 +1276,8 @@ html[data-motion="reduce"] :is(.btn, .opt, .level-btn, .case-tab, .btn-primary, 
 .section-header .section-subtitle { display: none; }
 .key-people-icon { display: none; }
 .guiding-question-connection { border-bottom: 0; }
+
+/* Reading-version dots: one, two or three filled, beside Quick, Clear and Full (how much text, not how good) */
+.lvl-dots { display: inline-flex; gap: 0.18em; margin-right: 0.45em; vertical-align: 0.05em; }
+.lvl-dots i { display: inline-block; width: 0.5em; height: 0.5em; border-radius: 50%; border: 0.09em solid currentColor; box-sizing: border-box; }
+.lvl-dots i.on { background: currentColor; }
